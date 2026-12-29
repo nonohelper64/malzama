@@ -1,0 +1,232 @@
+[
+  {
+    "file": "Psychiatry - Psychiatric History Taking (recording).m4a",
+    "bytes": 17261553,
+    "sha256": "c50eefd012ef607689e9d95e59351ec8158de446c7e032d25e759eef1d6e3e6f"
+  },
+  {
+    "file": "Psychiatry Lec 1 - Signs and Symptoms (recording).m4a",
+    "bytes": 4697055,
+    "sha256": "acc1ac022338e09e86a0f6b2c5f4a0f3417c63d48ec0725435bbd824071af171"
+  },
+  {
+    "file": "anes1-preop-questions-short.mp3",
+    "bytes": 2579373,
+    "sha256": "bac767a0d059b4f0b4d0a2dfe9c026fa056fa9f280e717c87f8bd439a8852e3f"
+  },
+  {
+    "file": "anes1-preop-summary-short.mp3",
+    "bytes": 2435373,
+    "sha256": "fbeb0975bf9977f3afda0779499020eaccad4412d1f280c599e32418c56a919d"
+  },
+  {
+    "file": "dm1-questions-short.mp3",
+    "bytes": 3034797,
+    "sha256": "fb21d38f4defb851f902c57c849e7a70b684c3eb4a3822a7bc7b3d4d11fca729"
+  },
+  {
+    "file": "dm1-summary-short.mp3",
+    "bytes": 2572845,
+    "sha256": "c1f3ce4a97de57e476bb4acdfcb1bb43561a0161573be899965d0cb1544757f1"
+  },
+  {
+    "file": "dm2-acute-questions-short.mp3",
+    "bytes": 2629293,
+    "sha256": "7b767a782517ccf23b6de58aa736ec13aff12017140620c35cbeb78df1e9aec9"
+  },
+  {
+    "file": "dm2-acute-summary-short.mp3",
+    "bytes": 2444973,
+    "sha256": "e4f2060e0c32ef80b3c74ec1058c8c1d42a0aa0ed5f01f94569066f9e5265532"
+  },
+  {
+    "file": "dm3-chronic-questions-short.mp3",
+    "bytes": 2955693,
+    "sha256": "cf18a734ed08a6c3a61e581028e01816675f2300f366e6522421f736bd4e880c"
+  },
+  {
+    "file": "dm3-chronic-summary-short.mp3",
+    "bytes": 2331693,
+    "sha256": "f267bbc98342cd58da8d1aa814f6a42f35387fefa89671587d472ff2dd11732d"
+  },
+  {
+    "file": "dm4-management-questions-short.mp3",
+    "bytes": 2491053,
+    "sha256": "1f968470cd9ac05bccc76d92d4d6e341cbb22b0172a855379350f2ea2aa0dfc5"
+  },
+  {
+    "file": "dm4-management-summary-short.mp3",
+    "bytes": 2274093,
+    "sha256": "b31970e761bede05d375c64a6e61f8e9c1bfb1831e5968837bfab96f2b77cac4"
+  },
+  {
+    "file": "fm1-principles-questions-short.mp3",
+    "bytes": 3136173,
+    "sha256": "152211a3bc64b52b192caab4a375eb8c74a0873cb8489be61f1af50b7b13facc"
+  },
+  {
+    "file": "fm1-principles-summary-short.mp3",
+    "bytes": 2197293,
+    "sha256": "9463f2834e0b6b0ec714cacbec508f56c9b64f07fbadf747146af7784adbc0ab"
+  },
+  {
+    "file": "fm2-newborn-questions-short.mp3",
+    "bytes": 2320173,
+    "sha256": "560d1998318bd11a6361be317f1757e75eb7597b5cef060cb5e2f72d51b85c4b"
+  },
+  {
+    "file": "fm2-newborn-summary-short.mp3",
+    "bytes": 2581677,
+    "sha256": "104bddfc55cecd08d7e5808695946125788112654a075dc73c614f255fed9d8f"
+  },
+  {
+    "file": "fm3-nutrition-questions-short.mp3",
+    "bytes": 2295597,
+    "sha256": "c45d9afff99c23478787fccdd4ba2bcf91aa892e2a5363b67ffe32c2d82991fa"
+  },
+  {
+    "file": "fm3-nutrition-summary-short.mp3",
+    "bytes": 2377773,
+    "sha256": "6a50c28808395dd9328abdc54ff892661bd3cc8bf378eca7b0e88c80e2ff726a"
+  },
+  {
+    "file": "gyn1-questions.mp3",
+    "bytes": 1969965,
+    "sha256": "c0ca436232be14da96bd653ab70a06f8b3676ed58422e67ca6641ed6fb3de9c9"
+  },
+  {
+    "file": "gyn1-summary-part1.mp3",
+    "bytes": 1946157,
+    "sha256": "d99f13b5eb149964c2461b9f3dc9532ab8d2edbb02146fc65435ca730cd67534"
+  },
+  {
+    "file": "gyn1-summary-part2.mp3",
+    "bytes": 1466157,
+    "sha256": "76cdab360d3703bca279fbbae5a40638f11828efddb1acfcf669423d0c011be7"
+  },
+  {
+    "file": "gyn1-summary-part3.mp3",
+    "bytes": 1449645,
+    "sha256": "afd6562aa293238b5aac79fa6b28d8644b456f87a3a60a263b29adbce002f3d8"
+  },
+  {
+    "file": "gyn2-questions.mp3",
+    "bytes": 2127405,
+    "sha256": "cbf04665ccdd29681de50910deb0a62ded55877d5e7e2d330bb0bbcd5ba3baa7"
+  },
+  {
+    "file": "gyn2-summary-part1.mp3",
+    "bytes": 1373613,
+    "sha256": "341cba485c8e3e998e70f553f09c95ce2ef17e74b6b7b19ab4ff74c0e2346e39"
+  },
+  {
+    "file": "gyn2-summary-part2.mp3",
+    "bytes": 1801005,
+    "sha256": "7a8a7f2ef9a9694060edc8be0ffdc7d608ffe55f11a055b76a2fd99b0969c9f2"
+  },
+  {
+    "file": "gyn3-questions-short.mp3",
+    "bytes": 3361197,
+    "sha256": "c08c877f6405f9051d484e9f1806b9ebf76d0687dad5e9a01375c10c544bbacb"
+  },
+  {
+    "file": "gyn3-summary-short.mp3",
+    "bytes": 2577837,
+    "sha256": "d4963e78d8c32aa0f9054ee7b58a8567987c1693f92b3dec6c30a963394cc689"
+  },
+  {
+    "file": "gyn3c-prenatal-questions-short.mp3",
+    "bytes": 3322797,
+    "sha256": "b56ad8f5af2c4d3a56bb7ab1db019403877dc380d39b74824ab04b90273444cf"
+  },
+  {
+    "file": "gyn3c-prenatal-summary-short.mp3",
+    "bytes": 2454573,
+    "sha256": "334cbf940239efc59b649b8b44e0883a4db4a2c23d1406ed242a646b9346c2b3"
+  },
+  {
+    "file": "lrt-questions-77fe6fb0.mp3",
+    "bytes": 2772045,
+    "sha256": "ab143e257267394adf635e88a30585d26ff4513e4a461bfddda7f59a56dfec5c"
+  },
+  {
+    "file": "lrt-summary-428fe1a7.mp3",
+    "bytes": 2857581,
+    "sha256": "7e0bb8ead0d7e0fcbc9142c96296be4cf780a1f6b4902aa9191fc13709a763ea"
+  },
+  {
+    "file": "peds1-questions.mp3",
+    "bytes": 2769837,
+    "sha256": "0f4bd20aff4fba4f849ab3ebfa8b0f10a0fdb56160e1d0694803ca713cf14a82"
+  },
+  {
+    "file": "peds1-summary.mp3",
+    "bytes": 3543981,
+    "sha256": "1b39cfa83c431e2d11c47c316a19ad2ce7d4d8fffba2ddd169bb0743f7576cfe"
+  },
+  {
+    "file": "peds2-questions.mp3",
+    "bytes": 2227245,
+    "sha256": "c6989137e813aac48f6a5c0a48191eb8d3d41b7dcf91a0ac2686a772c3a3098c"
+  },
+  {
+    "file": "peds2-summary.mp3",
+    "bytes": 2734125,
+    "sha256": "d504b3657999a47aaba9ea6ddaf2e5d9684083bff4d5549be005870925560d5e"
+  },
+  {
+    "file": "peds2-vip-week2-questions.mp3",
+    "bytes": 3453357,
+    "sha256": "8a73f24c1280ce78bbaaf536f871952dda67889a18442355d3e7797aa3f67b49"
+  },
+  {
+    "file": "peds2-vip-week2-summary.mp3",
+    "bytes": 3055533,
+    "sha256": "bb03c4ac3f3494fcd73744a40b295b33ccb27382b3edf376bf168c48b0a75923"
+  },
+  {
+    "file": "peds3-questions-01-10.mp3",
+    "bytes": 2209005,
+    "sha256": "c6d1eab5b2caaca458cc428ad9edfdc35a94a0a1e5896d5cca73e6e0df1319c5"
+  },
+  {
+    "file": "peds3-questions-11-15.mp3",
+    "bytes": 1160109,
+    "sha256": "5722eee178542313c1d8c25f73e8e77fe6cfc3d1c1ef8aa58455e0a7220baaa9"
+  },
+  {
+    "file": "peds3-questions-16-20.mp3",
+    "bytes": 1480941,
+    "sha256": "bd505ff12cde9dc4660dce6ef021db31392f4953c08c9768631eef19782b7928"
+  },
+  {
+    "file": "peds3-summary-review.mp3",
+    "bytes": 2604141,
+    "sha256": "a693d9e7bd72b57fb437d798733250d0c111e01dcc692c03f6d53238998feb6b"
+  },
+  {
+    "file": "pituitary-questions-4e9c091c.mp3",
+    "bytes": 2949741,
+    "sha256": "49bc041f00ed5b6887e1a9cfe3dcea200d3fe73f0d422d17b1cafd6bc35d54db"
+  },
+  {
+    "file": "pituitary-summary-6210c7b7.mp3",
+    "bytes": 2784429,
+    "sha256": "dd35e01ac41bb42fd3890053376267ec41d8bc831f1c087fff182c56d505bdcf"
+  },
+  {
+    "file": "psy1-signs-questions-short.mp3",
+    "bytes": 3459885,
+    "sha256": "8449817fd02942ac9e1eda4c92956cd59e2552f6479e21a3320372f148ab7b00"
+  },
+  {
+    "file": "psy1-signs-summary-short.mp3",
+    "bytes": 2458797,
+    "sha256": "0c45f00e4b584e7952c8aa0606a50f1d7125232667274c4181e9564c32757012"
+  },
+  {
+    "file": "psy2-mse-questions.mp3",
+    "bytes": 1957101,
+    "sha256": "9d73065aeb7ebbd9fc5720fc05af5e8b0dd78be7f25b585998e6661f068cc26c"
+  }
+]
