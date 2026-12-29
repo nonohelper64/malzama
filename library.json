@@ -1,5 +1,5 @@
 {
-  "source_seq": 231,
+  "source_seq": 232,
   "cards": [
     {
       "eyebrow": "Practical",
@@ -780,7 +780,16 @@
       ]
     },
     {
-      "audioLinks": [],
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./psy3-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./psy3-questions-review.mp3"
+        }
+      ],
       "eyebrow": "Lecture 3",
       "flashcardsCount": "20",
       "flashcardsUrl": "",
@@ -791,8 +800,7 @@
       "pdfUrl": "https://drive.google.com/file/d/14YC2v-iW_nRiaP6C7uziphM9SnUz_d44/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psychiatry-Lecture-3--Schizophrenia-20-cards-VQKL9DQhmVtx6QPyj",
       "remnoteButtonLabel": "RemNote (20 كارت)",
-      "revisionUrl": "https://drive.google.com/file/d/1lP_LrozNN4XrJFUc0oe9M9GtUb5z7tzj/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-      "revisionButtonLabel": "ملخص المراجعة · صفحتان",
+      "revisionUrl": "",
       "subject": "psy",
       "subjectAr": "نفسية",
       "subjectEn": "Psychiatry",
@@ -802,7 +810,14 @@
       "version": "v5 + recording",
       "videoFileId": "",
       "videoUrl": "",
-      "videoRequestLabel": "اطلب فيديو"
+      "videoRequestLabel": "اطلب فيديو",
+      "revisionLinks": [
+        {
+          "label": "ملخص المراجعة",
+          "url": "https://drive.google.com/file/d/1QCMrmlOeBPpKprzT2nDYSgSlfiqEUwrP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1lP_LrozNN4XrJFUc0oe9M9GtUb5z7tzj/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
     },
     {
       "audioLinks": [],
@@ -1051,7 +1066,16 @@
       "videoUrl": ""
     },
     {
-      "audioLinks": [],
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn5-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn5-questions-review.mp3"
+        }
+      ],
       "eyebrow": "Lecture 5",
       "flashcardsCount": "22",
       "group": "",
@@ -1068,7 +1092,8 @@
       "summary": "النزيف في آخر الحمل: الانفصال، المنزاحة، الـaccreta، vasa previa، وتمزق الرحم.",
       "title": "Late Pregnancy Bleeding",
       "updated": "2026-12-21",
-      "version": "v1"
+      "version": "v1",
+      "museReviewUrl": "https://drive.google.com/file/d/1ASnRoyLGlahYhfhxe7ukQlcUJ044p14B/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
     },
     {
       "audioLinks": [],
@@ -1129,7 +1154,13 @@
       "updated": "2026-12-20",
       "version": "v1",
       "videoFileId": "",
-      "videoUrl": ""
+      "videoUrl": "",
+      "resourceLinks": [
+        {
+          "label": "سلايدات المحاضرة",
+          "url": "https://drive.google.com/file/d/1uGj9ajbBWQ8-b3gr_pUU-FRSHRseQD9a/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ]
     },
     {
       "audioLinks": [],
@@ -1156,11 +1187,11 @@
       "audioLinks": [
         {
           "label": "مراجعة صوتية للملخص",
-          "url": "./lrt-summary-428fe1a7.mp3"
+          "url": "./peds4-summary-review.mp3"
         },
         {
           "label": "مراجعة صوتية للأسئلة",
-          "url": "./lrt-questions-77fe6fb0.mp3"
+          "url": "./peds4-questions-review.mp3"
         }
       ],
       "eyebrow": "Lecture 4",
@@ -1192,6 +1223,42 @@
       "videoLength": "9:19",
       "videoReviewUrl": "",
       "videoUrl": "https://drive.google.com/file/d/1jA5-N2Z0ktGS0mVRLN4EJfNBc1CdqAKQ/view"
+    }
+  ],
+  "recordings": [
+    {
+      "key": "rec-2026-12-29-sessions",
+      "order": 3,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "Three sessions · Skills lab, video round and GD",
+      "summary": "Skills lab: blood pressure, cervical assessment, and second stage. Video round: obstetric complications. GD: late-pregnancy bleeding.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./sessions-2026-12-30-obgyn.mp3",
+      "pdfUrl": "./obgyn-three-sessions-companion-2026-12-29.pdf"
+    },
+    {
+      "key": "rec-2026-12-29-obgyn03",
+      "order": 2,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "OB/GYN Lecture 03 · Preconception care and prenatal lab testing",
+      "summary": "Preconception care and prenatal laboratory testing.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./gyn3-bedtime.mp3"
+    },
+    {
+      "key": "rec-2026-12-29-obgyn02",
+      "order": 1,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "OB/GYN Lecture 02 · Physiological changes and placental hormones",
+      "summary": "Physiological changes in pregnancy and placental hormones.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./gyn2-bedtime.mp3"
     }
   ]
 }
