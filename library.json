@@ -1149,7 +1149,12 @@
       "flashcardsCount": "22",
       "group": "",
       "key": "gyn-5",
-      "moreVideos": [],
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢١ دقيقة)",
+          "url": "https://drive.google.com/file/d/1eydEKpjHrSjLfULqMzwTmDKdDCjyO1lo/view"
+        }
+      ],
       "pdfFileId": "1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4",
       "pdfUrl": "https://drive.google.com/file/d/1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Late-Pregnancy-Bleeding-22-cards-3v62B7A56usy0X95T",
