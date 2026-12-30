@@ -167,7 +167,12 @@
       "eyebrow": "Lecture 1",
       "group": "",
       "key": "im-1",
-      "moreVideos": [],
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٥ دقيقة)",
+          "url": "https://drive.google.com/file/d/1UZOSKvwCYQSQIl9kPvwj2gBfay6f0ZYB/view"
+        }
+      ],
       "museReviewUrl": "https://drive.google.com/file/d/1xHJXPLGLub1ykgB8qDA9-VAvGEMZ-eDR/view",
       "pdfFileId": "1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys",
       "pdfUrl": "https://drive.google.com/file/d/1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys/view",
