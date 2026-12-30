@@ -1063,7 +1063,12 @@
       "key": "gyn-3c"
     },
     {
-      "audioLinks": [],
+      "audioLinks": [
+        {
+          "label": "شرح صوتي كامل · 19:11",
+          "url": "./gyn4-explanation-full.mp3"
+        }
+      ],
       "audioUrl": "",
       "eyebrow": "Lecture 4",
       "flashcardsCount": "",
@@ -1089,7 +1094,12 @@
           "url": "https://drive.google.com/file/d/1yIPh8NrOSrwABlqX2KX--q_DBkpa6_8u/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
         }
       ],
-      "revisionLinks": [],
+      "revisionLinks": [
+        {
+          "label": "ملخص المراجعة",
+          "url": "./OBGYN-failed-pregnancy-GTN-companion-2026-12-30.pdf"
+        }
+      ],
       "revisionUrl": "",
       "subject": "gyn",
       "subjectAr": "نسا",
