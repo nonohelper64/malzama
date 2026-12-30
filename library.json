@@ -1059,7 +1059,12 @@
       "flashcardsCount": "",
       "flashcardsUrl": "",
       "group": "",
-      "moreVideos": [],
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (١٦ دقيقة)",
+          "url": "https://drive.google.com/file/d/1Vr4ooSZ83TtMRFwYPq62qZBE93JacN4T/view"
+        }
+      ],
       "pdfFileId": "1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi",
       "pdfUrl": "https://drive.google.com/file/d/1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "",
