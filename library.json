@@ -226,12 +226,8 @@
     {
       "audioLinks": [
         {
-          "label": "مراجعة صوتية للملخص، الجزء ١",
-          "url": "./gyn2-summary-part1.mp3"
-        },
-        {
-          "label": "مراجعة صوتية للملخص، الجزء ٢",
-          "url": "./gyn2-summary-part2.mp3"
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn2-summary.mp3"
         },
         {
           "label": "مراجعة صوتية للأسئلة",
@@ -266,16 +262,8 @@
     {
       "audioLinks": [
         {
-          "label": "مراجعة صوتية للملخص، الجزء ١",
-          "url": "./gyn1-summary-part1.mp3"
-        },
-        {
-          "label": "مراجعة صوتية للملخص، الجزء ٢",
-          "url": "./gyn1-summary-part2.mp3"
-        },
-        {
-          "label": "مراجعة صوتية للملخص، الجزء ٣",
-          "url": "./gyn1-summary-part3.mp3"
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn1-summary.mp3"
         },
         {
           "label": "مراجعة صوتية للأسئلة",
@@ -440,12 +428,8 @@
           "url": "./peds3-questions-01-10.mp3"
         },
         {
-          "label": "مراجعة صوتية للأسئلة ١١ إلى ١٥",
-          "url": "./peds3-questions-11-15.mp3"
-        },
-        {
-          "label": "مراجعة صوتية للأسئلة ١٦ إلى ٢٠",
-          "url": "./peds3-questions-16-20.mp3"
+          "label": "مراجعة صوتية للأسئلة ١١ إلى ٢٠",
+          "url": "./peds3-questions-11-20.mp3"
         }
       ],
       "eyebrow": "Lecture 3",
@@ -774,10 +758,15 @@
       "key": "psy-2",
       "audioLinks": [
         {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./psy2-mse-summary.mp3"
+        },
+        {
           "label": "مراجعة صوتية لأسئلة فحص الحالة العقلية",
           "url": "./psy2-mse-questions.mp3"
         }
-      ]
+      ],
+      "museReviewUrl": "./2026-12-19_psychiatry-history-taking-rapid-review_from-Muse.pdf"
     },
     {
       "audioLinks": [
