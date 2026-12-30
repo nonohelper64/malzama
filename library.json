@@ -926,7 +926,12 @@
       "flashcardsUrl": "",
       "group": "Handout: Lec. 4",
       "key": "im-5",
-      "moreVideos": [],
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٣ دقيقة)",
+          "url": "https://drive.google.com/file/d/1Uy-CAlSMFNl1RDJikxuycxr08QJFlcr6/view"
+        }
+      ],
       "museReviewUrl": "https://drive.google.com/file/d/1-IEbh_Grc74jwLYDCFlkCXrrSck_splg/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "pdfFileId": "165220Oz7JeWVmgC33j3ffpdQEUQK-bWL",
       "pdfUrl": "https://drive.google.com/file/d/165220Oz7JeWVmgC33j3ffpdQEUQK-bWL/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
