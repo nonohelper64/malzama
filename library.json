@@ -986,7 +986,12 @@
       "flashcardsCount": "",
       "flashcardsUrl": "",
       "group": "",
-      "moreVideos": [],
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٣ دقيقة)",
+          "url": "https://drive.google.com/file/d/1QatJH4SjRUF9JW0Sa8xjzUKjc5a_hA-C/view"
+        }
+      ],
       "pdfFileId": "",
       "remnoteUrl": "",
       "revisionLinks": [],
