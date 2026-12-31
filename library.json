@@ -1,1353 +1,1389 @@
 {
- "source_seq": 233,
- "cards": [
-  {
-   "eyebrow": "Practical",
-   "group": "العملي، 13 ديسمبر",
-   "key": "im-clin-practical",
-   "moreVideos": [],
-   "pdfFileId": "1x0tFRXt57eMjCoCl5q4bOcuGmevgO4dT",
-   "pdfUrl": "https://drive.google.com/file/d/1x0tFRXt57eMjCoCl5q4bOcuGmevgO4dT/view",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "عملي الأحد: حالة القدم السكرية، والأكوام اللي بتتسأل",
-   "title": "IM Practical - 13 December 2026",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "1sugTPNqQpKw_DTKD6ex_HODU2F_Fq72R",
-   "videoUrl": "https://drive.google.com/file/d/1sugTPNqQpKw_DTKD6ex_HODU2F_Fq72R/view",
-   "audioLinks": []
-  },
-  {
-   "eyebrow": "Case",
-   "group": "العملي، 13 ديسمبر",
-   "key": "im-clin-foot",
-   "moreVideos": [],
-   "pdfFileId": "13CjGhcW4nwcfbk0AFxbPFR0m3sBWyYzo",
-   "pdfUrl": "https://drive.google.com/file/d/13CjGhcW4nwcfbk0AFxbPFR0m3sBWyYzo/view",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "حالة القدم السكرية بالتفصيل، ومعنى كل علامة في الفحص",
-   "title": "The Silent Diabetic Foot",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "1gQA08vJYutCRzkPTLL8PB2Rfvr2TErx1",
-   "videoUrl": "https://drive.google.com/file/d/1gQA08vJYutCRzkPTLL8PB2Rfvr2TErx1/view",
-   "audioLinks": []
-  },
-  {
-   "eyebrow": "Case",
-   "group": "العملي، 13 ديسمبر",
-   "key": "im-clin-dm",
-   "moreVideos": [],
-   "pdfFileId": "1t70qSBsPpTOv355COPJPU-4t03UOQNj6",
-   "pdfUrl": "https://drive.google.com/file/d/1t70qSBsPpTOv355COPJPU-4t03UOQNj6/view",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "حالة سكر كاملة من الشكوى للتشخيص والخطة",
-   "title": "Diabetes Mellitus Case Study",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "1wEjBqOxSAs2i09r_dI3eiRH2nYHw9i1b",
-   "videoUrl": "https://drive.google.com/file/d/1wEjBqOxSAs2i09r_dI3eiRH2nYHw9i1b/view",
-   "audioLinks": []
-  },
-  {
-   "eyebrow": "Clinical skills",
-   "group": "العملي، 13 ديسمبر",
-   "key": "im-clin-ros",
-   "moreVideos": [],
-   "pdfFileId": "1pYdhbPOZTD41_H2MRAVtxKchYLG9kS4i",
-   "pdfUrl": "https://drive.google.com/file/d/1pYdhbPOZTD41_H2MRAVtxKchYLG9kS4i/view",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "الـ١٢ محطة اللي تمشيها مع كل مريض بدل ما تفتكر",
-   "title": "Review of Systems",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "1XSb4btri2GRGdIriP2NJIMlnUBENJdQH",
-   "videoUrl": "https://drive.google.com/file/d/1XSb4btri2GRGdIriP2NJIMlnUBENJdQH/view",
-   "audioLinks": []
-  },
-  {
-   "eyebrow": "Clinical skills",
-   "group": "العملي، 13 ديسمبر",
-   "key": "im-clin-he",
-   "moreVideos": [],
-   "pdfFileId": "",
-   "pdfUrl": "",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "التاريخ المرضي والفحص، خطوة بخطوة",
-   "title": "History and Examination",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "1i5JdHny9_jkKqUPr7k-eAOhLyVtxO1ng",
-   "videoUrl": "https://drive.google.com/file/d/1i5JdHny9_jkKqUPr7k-eAOhLyVtxO1ng/view",
-   "audioLinks": []
-  },
-  {
-   "audioLinks": [
+  "source_seq": 233,
+  "cards": [
     {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./dm3-chronic-summary-short.mp3"
+      "eyebrow": "Practical",
+      "group": "العملي، 13 ديسمبر",
+      "key": "im-clin-practical",
+      "moreVideos": [],
+      "pdfFileId": "1x0tFRXt57eMjCoCl5q4bOcuGmevgO4dT",
+      "pdfUrl": "https://drive.google.com/file/d/1x0tFRXt57eMjCoCl5q4bOcuGmevgO4dT/view",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "عملي الأحد: حالة القدم السكرية، والأكوام اللي بتتسأل",
+      "title": "IM Practical - 13 December 2026",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "1sugTPNqQpKw_DTKD6ex_HODU2F_Fq72R",
+      "videoUrl": "https://drive.google.com/file/d/1sugTPNqQpKw_DTKD6ex_HODU2F_Fq72R/view",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./dm3-chronic-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 3",
-   "group": "",
-   "key": "im-3",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1Vb8rht20qeV0-j_SAXw1NfN8iplY9K8W/view",
-   "pdfFileId": "1RYqp0l1c72ItUO8N3Lz54qzssMSiqOxB",
-   "pdfUrl": "https://drive.google.com/file/d/1RYqp0l1c72ItUO8N3Lz54qzssMSiqOxB/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-4--Diabetes-complications-and-the-diabetic-foot-kx1yqiNWUx8bLn0Hh",
-   "revisionUrl": "https://drive.google.com/file/d/1L2_Mi3OVJzlmRIo9E8sCoL0xRecltzgd/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "المضاعفات المزمنة، والميكرو والماكرو",
-   "title": "Chronic Complications: Microvascular and Macrovascular",
-   "updated": "2026-12-16",
-   "version": "v5",
-   "videoFileId": "",
-   "videoReviewUrl": "https://drive.google.com/file/d/1sOkp992l43I35ZPLB0WErlRlI7iiEejs/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": ""
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./dm2-acute-summary-short.mp3"
+      "eyebrow": "Case",
+      "group": "العملي، 13 ديسمبر",
+      "key": "im-clin-foot",
+      "moreVideos": [],
+      "pdfFileId": "13CjGhcW4nwcfbk0AFxbPFR0m3sBWyYzo",
+      "pdfUrl": "https://drive.google.com/file/d/13CjGhcW4nwcfbk0AFxbPFR0m3sBWyYzo/view",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "حالة القدم السكرية بالتفصيل، ومعنى كل علامة في الفحص",
+      "title": "The Silent Diabetic Foot",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "1gQA08vJYutCRzkPTLL8PB2Rfvr2TErx1",
+      "videoUrl": "https://drive.google.com/file/d/1gQA08vJYutCRzkPTLL8PB2Rfvr2TErx1/view",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./dm2-acute-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 2",
-   "group": "",
-   "key": "im-2",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/17SL1Mv0Jdu4yK9xwiD9kSzJSwaOpGTh3/view",
-   "pdfFileId": "1ulepKltzdcR2cf5_KLKHOPkr0CYV72t1",
-   "pdfUrl": "https://drive.google.com/file/d/1ulepKltzdcR2cf5_KLKHOPkr0CYV72t1/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-3--Diabetic-ketoacidosis-and-hyperosmolar-states-jMWZf8pldIF3VsRfs",
-   "revisionUrl": "https://drive.google.com/file/d/1xUydcQIx1ENatE8SgC-A5TOUZPSGF3dQ/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "DKA و HONK ونقص السكر",
-   "title": "Acute Complications: DKA, HONK and Hypoglycemia",
-   "updated": "2026-12-17",
-   "version": "v3b",
-   "videoFileId": "",
-   "videoReviewUrl": "https://drive.google.com/file/d/1xaA6bvt3t1ClSDtjgVwQnAYacmoJYB7S/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": ""
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./dm1-summary-short.mp3"
+      "eyebrow": "Case",
+      "group": "العملي، 13 ديسمبر",
+      "key": "im-clin-dm",
+      "moreVideos": [],
+      "pdfFileId": "1t70qSBsPpTOv355COPJPU-4t03UOQNj6",
+      "pdfUrl": "https://drive.google.com/file/d/1t70qSBsPpTOv355COPJPU-4t03UOQNj6/view",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "حالة سكر كاملة من الشكوى للتشخيص والخطة",
+      "title": "Diabetes Mellitus Case Study",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "1wEjBqOxSAs2i09r_dI3eiRH2nYHw9i1b",
+      "videoUrl": "https://drive.google.com/file/d/1wEjBqOxSAs2i09r_dI3eiRH2nYHw9i1b/view",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./dm1-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 1",
-   "group": "",
-   "key": "im-1",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢٥ دقيقة)",
-     "url": "https://drive.google.com/file/d/1m90osTf4Yxzn450bqM-9fXC4XiPN_Pg1/view"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1xHJXPLGLub1ykgB8qDA9-VAvGEMZ-eDR/view",
-   "pdfFileId": "1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys",
-   "pdfUrl": "https://drive.google.com/file/d/1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-1--Diabetes-mellitus-diagnosis-and-classification-gRpETUiXSpteyTvWT",
-   "revisionUrl": "https://drive.google.com/file/d/1kTBSNxdy9nU3VGuO7Yb4OwRqnwK2w55u/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "التشخيص والتصنيف، والأرقام اللي بتتسأل في الامتحان",
-   "title": "Diabetes Mellitus: Diagnosis and Classification",
-   "updated": "2026-12-15",
-   "version": "v7",
-   "videoFileId": "1E8AW8iajUJc2kTNWKz3eW_2jnbN205SF",
-   "videoReviewUrl": "https://drive.google.com/file/d/1AJ3Va6JvdqMG0A2UrMNDyn61T6V4fC42/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1E8AW8iajUJc2kTNWKz3eW_2jnbN205SF/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./gyn3-summary-short.mp3"
+      "eyebrow": "Clinical skills",
+      "group": "العملي، 13 ديسمبر",
+      "key": "im-clin-ros",
+      "moreVideos": [],
+      "pdfFileId": "1pYdhbPOZTD41_H2MRAVtxKchYLG9kS4i",
+      "pdfUrl": "https://drive.google.com/file/d/1pYdhbPOZTD41_H2MRAVtxKchYLG9kS4i/view",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "الـ١٢ محطة اللي تمشيها مع كل مريض بدل ما تفتكر",
+      "title": "Review of Systems",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "1XSb4btri2GRGdIriP2NJIMlnUBENJdQH",
+      "videoUrl": "https://drive.google.com/file/d/1XSb4btri2GRGdIriP2NJIMlnUBENJdQH/view",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./gyn3-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 3",
-   "flashcardsCount": "20",
-   "flashcardsLabel": "فلاش كاردز ملوّنة",
-   "flashcardsUrl": "https://drive.google.com/file/d/11bzgJit0mSZ81Cb0LENlq-ZunMZA4AMA/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "group": "",
-   "key": "gyn-3",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (١٩ دقيقة)",
-     "url": "https://drive.google.com/file/d/1P_tEb3IL-iFocphAtMw4jXAM6ui66jHP/view"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/19SJmjbHDIF7F_jOYizTdjzsnAo3SWUR3/view",
-   "pdfFileId": "14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o",
-   "pdfUrl": "https://drive.google.com/file/d/14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-3--Preconception-and-prenatal-care-20-cards-2giN96iD7djVG3Iny",
-   "revisionUrl": "https://drive.google.com/file/d/1OFxFDmdCypUFEK6CF84sdOWN5r5ZcYlu/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "زيارة ما قبل الحمل، الفوليك، الـteratogens، ولاب التلت تلاتة.",
-   "title": "Preconception and Prenatal Care",
-   "updated": "2026-12-15",
-   "version": "v4",
-   "videoFileId": "12ekFl9bSbCu3w7hXBEmKq0bQhf9hx3xv",
-   "videoReviewUrl": "https://drive.google.com/file/d/1N0zgBP5ckjuYn70R39x4v-jgRmnFivHb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/12ekFl9bSbCu3w7hXBEmKq0bQhf9hx3xv/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./gyn2-summary.mp3"
+      "eyebrow": "Clinical skills",
+      "group": "العملي، 13 ديسمبر",
+      "key": "im-clin-he",
+      "moreVideos": [],
+      "pdfFileId": "",
+      "pdfUrl": "",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "التاريخ المرضي والفحص، خطوة بخطوة",
+      "title": "History and Examination",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "1i5JdHny9_jkKqUPr7k-eAOhLyVtxO1ng",
+      "videoUrl": "https://drive.google.com/file/d/1i5JdHny9_jkKqUPr7k-eAOhLyVtxO1ng/view",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./gyn2-questions.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 2",
-   "group": "",
-   "key": "gyn-2",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (١١ دقيقة)",
-     "url": "https://drive.google.com/file/d/1MrocdbYp14R4XhH0tM0DWN_e8wPNP_VK/view"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./dm3-chronic-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./dm3-chronic-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 3",
+      "group": "",
+      "key": "im-3",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1Vb8rht20qeV0-j_SAXw1NfN8iplY9K8W/view",
+      "pdfFileId": "1RYqp0l1c72ItUO8N3Lz54qzssMSiqOxB",
+      "pdfUrl": "https://drive.google.com/file/d/1RYqp0l1c72ItUO8N3Lz54qzssMSiqOxB/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-4--Diabetes-complications-and-the-diabetic-foot-kx1yqiNWUx8bLn0Hh",
+      "revisionUrl": "https://drive.google.com/file/d/1L2_Mi3OVJzlmRIo9E8sCoL0xRecltzgd/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "المضاعفات المزمنة، والميكرو والماكرو",
+      "title": "Chronic Complications: Microvascular and Macrovascular",
+      "updated": "2026-12-16",
+      "version": "v5",
+      "videoFileId": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1sOkp992l43I35ZPLB0WErlRlI7iiEejs/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": ""
     },
     {
-     "label": "فيديو الشرح (٢٠ دقيقة)",
-     "url": "https://drive.google.com/file/d/19-CzrQYnWzWohy2e-KmuzCmGdchBBkXb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1pmwXgFPmW_UCMBW9tRaNqFNyj5KW7FcB/view",
-   "pdfFileId": "1zoM28LmKGVBIGY5VuuBrRlPrYFepLF-c",
-   "pdfUrl": "https://drive.google.com/file/d/1zoM28LmKGVBIGY5VuuBrRlPrYFepLF-c/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-2--Physiological-changes-in-pregnancy-mOAR9RZiwISvGQkQp",
-   "revisionUrl": "https://drive.google.com/file/d/1WPNDQovgC0C12XFBzTk_OerxkFXyN_Hi/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "تغيرات الحمل بالأنظمة، جدول النسب، والهرمونات الأربعة.",
-   "title": "Physiological Changes in Pregnancy and Placental Hormones",
-   "updated": "2026-12-14",
-   "version": "v1",
-   "videoFileId": "1Mtbh7MbEDIVFfYNH9wy-mwoVqhEgCP0x",
-   "videoReviewUrl": "https://drive.google.com/file/d/1n94Kg1UTHWRqhsnjWN-vuvtAUVBiiiA6/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1Mtbh7MbEDIVFfYNH9wy-mwoVqhEgCP0x/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./gyn1-summary.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./dm2-acute-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./dm2-acute-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 2",
+      "group": "",
+      "key": "im-2",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/17SL1Mv0Jdu4yK9xwiD9kSzJSwaOpGTh3/view",
+      "pdfFileId": "1ulepKltzdcR2cf5_KLKHOPkr0CYV72t1",
+      "pdfUrl": "https://drive.google.com/file/d/1ulepKltzdcR2cf5_KLKHOPkr0CYV72t1/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-3--Diabetic-ketoacidosis-and-hyperosmolar-states-jMWZf8pldIF3VsRfs",
+      "revisionUrl": "https://drive.google.com/file/d/1xUydcQIx1ENatE8SgC-A5TOUZPSGF3dQ/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "DKA و HONK ونقص السكر",
+      "title": "Acute Complications: DKA, HONK and Hypoglycemia",
+      "updated": "2026-12-17",
+      "version": "v3b",
+      "videoFileId": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1xaA6bvt3t1ClSDtjgVwQnAYacmoJYB7S/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": ""
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./gyn1-questions.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 1",
-   "group": "",
-   "key": "gyn-1",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢٨ دقيقة)",
-     "url": "https://drive.google.com/file/d/1LUplwnkcSNQnwEHG4kLGqwjiT3jc3rS8/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1ZtS-L-QBv7B7I8OjrfhAfoLc87SWszIx/view",
-   "pdfFileId": "1E-hesWxv_mB2sN1VKrs1iRiNQmoP7ILx",
-   "pdfUrl": "https://drive.google.com/file/d/1E-hesWxv_mB2sN1VKrs1iRiNQmoP7ILx/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Embryology-and-Genetics-20-cards-kn5Bw233gHjVkbNO8",
-   "revisionUrl": "https://drive.google.com/file/d/1iYTD0PrvPWDIMhSi4zmuICAmaXAkdtK4/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "نقاط الـMCQ المعلّمة، الأسابيع ١–٨، نوافذ الـteratology، جدول الـteratogens، والوراثة.",
-   "title": "Embryology and Genetics",
-   "updated": "2026-12-19",
-   "version": "v3",
-   "videoFileId": "1TDkcopddGkJWncyiQ3JYVza8wfWTdEHK",
-   "videoReviewUrl": "https://drive.google.com/file/d/1LFLg0ayUPqpJuGK9fOSiqRsfABZc7C4J/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1TDkcopddGkJWncyiQ3JYVza8wfWTdEHK/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-  },
-  {
-   "audioLinks": [],
-   "audioUrl": "",
-   "eyebrow": "Lecture 1b",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "gyn-1b",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1AL54CGEkQaMW53njha5UzYWj1pFEG__3",
-   "pdfUrl": "https://drive.google.com/file/d/1AL54CGEkQaMW53njha5UzYWj1pFEG__3/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Female-Reproductive-Anatomy-18-cards-C45BKnt2Zcqp3BfeJ",
-   "revisionLinks": [],
-   "revisionUrl": "https://drive.google.com/file/d/1DfpI5q38WJaZ8-aF56Au3FOnv2x4klja/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "تشريح الرحم والأنابيب والمبايض والمهبل. الأهداف تذكر Tanner stages والإجراءات النسائية الشائعة، لكن الشرائح الست لا تشرحها.",
-   "title": "Female Reproductive Anatomy",
-   "updated": "2026-12-22",
-   "version": "v1",
-   "videoDurationMinutes": "",
-   "videoFileId": "",
-   "videoReviewUrl": "",
-   "videoUrl": ""
-  },
-  {
-   "eyebrow": "SECTION",
-   "group": "",
-   "moreVideos": [],
-   "pdfFileId": "1qJhEae_w_Augl8njZw6onSsm4z5SGkEs",
-   "pdfUrl": "https://drive.google.com/file/d/1qJhEae_w_Augl8njZw6onSsm4z5SGkEs/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-1--History-and-examination-h5nrR9iOWdAp5gzKC",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "تاريخ الولادة والفحص — الـ٨ أجزاء بالترتيب",
-   "title": "Obstetric History and Examination",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "",
-   "videoUrl": "",
-   "key": "gyn-hist",
-   "audioLinks": []
-  },
-  {
-   "eyebrow": "Triads",
-   "group": "",
-   "moreVideos": [],
-   "pdfFileId": "",
-   "pdfUrl": "",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Triads----t87p6yMAL9rh1deGw",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "ترايادات نسا: سلس البول، الـcystocele والـrectocele",
-   "title": "Triads - مش موزعة",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "",
-   "videoUrl": "",
-   "key": "gyn-triads",
-   "audioLinks": []
-  },
-  {
-   "audioUrl": "",
-   "eyebrow": "Section · Chest examination",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "chest-exam",
-   "moreVideos": [],
-   "pdfFileId": "1EzUMJROqXYuguJMHhPEgj5nWWCVt-i6Q",
-   "pdfUrl": "https://drive.google.com/file/d/1EzUMJROqXYuguJMHhPEgj5nWWCVt-i6Q/view",
-   "remnoteUrl": "",
-   "resourceLinks": [
-    {
-     "label": "Chest findings by condition · 6 patterns",
-     "url": "https://files.instinct.com/mh00su8g6e5a-chest-findings-by-condition"
-    }
-   ],
-   "revisionUrl": "",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "فحص الصدر عند الأطفال — 58 سلايد",
-   "title": "Chest examination",
-   "updated": "2026-12-14",
-   "version": "",
-   "videoFileId": "13ObtQc2q1YYbtX_s1u3Qgt7nPx1GfqY6",
-   "videoUrl": "https://drive.google.com/file/d/13ObtQc2q1YYbtX_s1u3Qgt7nPx1GfqY6/view",
-   "audioLinks": []
-  },
-  {
-   "audioLinks": [],
-   "audioUrl": "",
-   "eyebrow": "Section · Cardiac Examination",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "peds-cardiac-exam",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1-T3ej7GNqJL7xbGp3Oo8Xqt6rRH4n-40",
-   "pdfUrl": "https://drive.google.com/file/d/1-T3ej7GNqJL7xbGp3Oo8Xqt6rRH4n-40/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "",
-   "resourceLinks": [
-    {
-     "label": "Full cardiac exam PDF · Inspection, palpation & auscultation (60 pages)",
-     "url": "https://drive.google.com/file/d/16S3Y6HxoHWvWKEk3jAJbC7SLenIcmuMk/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "revisionLinks": [],
-   "revisionUrl": "",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "أماكن السماع، أصوات القلب، ووصف الـmurmurs وتمييزها.",
-   "title": "Auscultation · Sounds & Murmurs",
-   "updated": "2026-12-22",
-   "version": "",
-   "videoDurationMinutes": "",
-   "videoFileId": "",
-   "videoReviewUrl": "",
-   "videoUrl": ""
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./peds3-summary-review.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./dm1-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./dm1-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "key": "im-1",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٥ دقيقة)",
+          "url": "https://drive.google.com/file/d/1m90osTf4Yxzn450bqM-9fXC4XiPN_Pg1/view"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1xHJXPLGLub1ykgB8qDA9-VAvGEMZ-eDR/view",
+      "pdfFileId": "1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys",
+      "pdfUrl": "https://drive.google.com/file/d/1ASiWYiGi1z0hpTnqyGGvwn_9TMVgDwys/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-1--Diabetes-mellitus-diagnosis-and-classification-gRpETUiXSpteyTvWT",
+      "revisionUrl": "https://drive.google.com/file/d/1kTBSNxdy9nU3VGuO7Yb4OwRqnwK2w55u/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "التشخيص والتصنيف، والأرقام اللي بتتسأل في الامتحان",
+      "title": "Diabetes Mellitus: Diagnosis and Classification",
+      "updated": "2026-12-15",
+      "version": "v7",
+      "videoFileId": "1E8AW8iajUJc2kTNWKz3eW_2jnbN205SF",
+      "videoReviewUrl": "https://drive.google.com/file/d/1AJ3Va6JvdqMG0A2UrMNDyn61T6V4fC42/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1E8AW8iajUJc2kTNWKz3eW_2jnbN205SF/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة ١ إلى ١٠",
-     "url": "./peds3-questions-01-10.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn3-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn3-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 3",
+      "flashcardsCount": "20",
+      "flashcardsLabel": "فلاش كاردز ملوّنة",
+      "flashcardsUrl": "https://drive.google.com/file/d/11bzgJit0mSZ81Cb0LENlq-ZunMZA4AMA/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "group": "",
+      "key": "gyn-3",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (١٩ دقيقة)",
+          "url": "https://drive.google.com/file/d/1P_tEb3IL-iFocphAtMw4jXAM6ui66jHP/view"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/19SJmjbHDIF7F_jOYizTdjzsnAo3SWUR3/view",
+      "pdfFileId": "14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o",
+      "pdfUrl": "https://drive.google.com/file/d/14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-3--Preconception-and-prenatal-care-20-cards-2giN96iD7djVG3Iny",
+      "revisionUrl": "https://drive.google.com/file/d/1OFxFDmdCypUFEK6CF84sdOWN5r5ZcYlu/view",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "زيارة ما قبل الحمل، الفوليك، الـteratogens، ولاب التلت تلاتة.",
+      "title": "Preconception and Prenatal Care",
+      "updated": "2026-12-15",
+      "version": "v4",
+      "videoFileId": "12ekFl9bSbCu3w7hXBEmKq0bQhf9hx3xv",
+      "videoReviewUrl": "https://drive.google.com/file/d/1N0zgBP5ckjuYn70R39x4v-jgRmnFivHb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/12ekFl9bSbCu3w7hXBEmKq0bQhf9hx3xv/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة ١١ إلى ٢٠",
-     "url": "./peds3-questions-11-20.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 3",
-   "flashcardsCount": "20",
-   "flashcardsUrl": "https://drive.google.com/file/d/1nRNcHLukRtn7qojF7ynBMtQBlTh5RxpH/view",
-   "group": "",
-   "key": "peds-3",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/12FHNYydNDebgTBUow_kgt4nOGJYzFc8e/view",
-   "pdfFileId": "11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S",
-   "pdfUrl": "https://drive.google.com/file/d/11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/ak5p15LE1BOvIg8le",
-   "revisionUrl": "https://drive.google.com/file/d/1bgZZkrdM0ZGDQZ3KOmSVx-0wpStnaAjr/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "عدوى الجهاز التنفسي العلوي",
-   "title": "Upper Respiratory Tract Infections",
-   "updated": "2026-12-17",
-   "version": "v8.1",
-   "videoFileId": "18IK9KWsyBdNWU88YaCRLptDTLzwXsLvE",
-   "videoReviewUrl": "https://drive.google.com/file/d/1c6wC645vrrVCg0Z9SHAUkiR6JFFpyABS/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/18IK9KWsyBdNWU88YaCRLptDTLzwXsLvE/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./peds2-summary.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn2-summary.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn2-questions.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 2",
+      "group": "",
+      "key": "gyn-2",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (١١ دقيقة)",
+          "url": "https://drive.google.com/file/d/1MrocdbYp14R4XhH0tM0DWN_e8wPNP_VK/view"
+        },
+        {
+          "label": "فيديو الشرح (٢٠ دقيقة)",
+          "url": "https://drive.google.com/file/d/19-CzrQYnWzWohy2e-KmuzCmGdchBBkXb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1pmwXgFPmW_UCMBW9tRaNqFNyj5KW7FcB/view",
+      "pdfFileId": "1zoM28LmKGVBIGY5VuuBrRlPrYFepLF-c",
+      "pdfUrl": "https://drive.google.com/file/d/1zoM28LmKGVBIGY5VuuBrRlPrYFepLF-c/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-2--Physiological-changes-in-pregnancy-mOAR9RZiwISvGQkQp",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "تغيرات الحمل بالأنظمة، جدول النسب، والهرمونات الأربعة.",
+      "title": "Physiological Changes in Pregnancy and Placental Hormones",
+      "updated": "2026-12-14",
+      "version": "v1",
+      "videoFileId": "1Mtbh7MbEDIVFfYNH9wy-mwoVqhEgCP0x",
+      "videoReviewUrl": "https://drive.google.com/file/d/1n94Kg1UTHWRqhsnjWN-vuvtAUVBiiiA6/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1Mtbh7MbEDIVFfYNH9wy-mwoVqhEgCP0x/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./peds2-questions.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn1-summary.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn1-questions.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "key": "gyn-1",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٨ دقيقة)",
+          "url": "https://drive.google.com/file/d/1LUplwnkcSNQnwEHG4kLGqwjiT3jc3rS8/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1ZtS-L-QBv7B7I8OjrfhAfoLc87SWszIx/view",
+      "pdfFileId": "1E-hesWxv_mB2sN1VKrs1iRiNQmoP7ILx",
+      "pdfUrl": "https://drive.google.com/file/d/1E-hesWxv_mB2sN1VKrs1iRiNQmoP7ILx/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Embryology-and-Genetics-20-cards-kn5Bw233gHjVkbNO8",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "نقاط الـMCQ المعلّمة، الأسابيع ١–٨، نوافذ الـteratology، جدول الـteratogens، والوراثة.",
+      "title": "Embryology and Genetics",
+      "updated": "2026-12-19",
+      "version": "v3",
+      "videoFileId": "1TDkcopddGkJWncyiQ3JYVza8wfWTdEHK",
+      "videoReviewUrl": "https://drive.google.com/file/d/1LFLg0ayUPqpJuGK9fOSiqRsfABZc7C4J/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1TDkcopddGkJWncyiQ3JYVza8wfWTdEHK/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
     },
     {
-     "label": "مراجعة صوتية للملخص · VIP Week 2",
-     "url": "./peds2-vip-week2-summary.mp3"
+      "audioLinks": [],
+      "audioUrl": "",
+      "eyebrow": "Lecture 1b",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "gyn-1b",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1AL54CGEkQaMW53njha5UzYWj1pFEG__3",
+      "pdfUrl": "https://drive.google.com/file/d/1AL54CGEkQaMW53njha5UzYWj1pFEG__3/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Female-Reproductive-Anatomy-18-cards-C45BKnt2Zcqp3BfeJ",
+      "revisionLinks": [],
+      "revisionUrl": "https://drive.google.com/file/d/1DfpI5q38WJaZ8-aF56Au3FOnv2x4klja/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "تشريح الرحم والأنابيب والمبايض والمهبل. الأهداف تذكر Tanner stages والإجراءات النسائية الشائعة، لكن الشرائح الست لا تشرحها.",
+      "title": "Female Reproductive Anatomy",
+      "updated": "2026-12-22",
+      "version": "v1",
+      "videoDurationMinutes": "",
+      "videoFileId": "",
+      "videoReviewUrl": "",
+      "videoUrl": ""
     },
     {
-     "label": "مراجعة صوتية للأسئلة · VIP Week 2",
-     "url": "./peds2-vip-week2-questions.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 2",
-   "group": "",
-   "key": "peds-2",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/12Ceq24_0H1mUJFIU_Rn68aMPmA4anuaT/view",
-   "pdfFileId": "1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ",
-   "pdfUrl": "https://drive.google.com/file/d/1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-3--Newborn-abdomen-jaundice-and-neonatal-infection-4DjRcHQ6U8ILtHfLb",
-   "revisionUrl": "https://drive.google.com/file/d/1wQXd2v-dF8OznD2zZbC4Rcgw9XXCT1aI/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "الجهاز الهضمي، الكبد، وعدوى المولود",
-   "title": "Gastrointestinal, Hepatobiliary and Neonatal Infections",
-   "updated": "2026-12-18",
-   "version": "v10",
-   "videoFileId": "1_UTnbnXVg_4q_zsnzyNvdcg-_d3gp2if",
-   "videoUrl": "https://drive.google.com/file/d/1_UTnbnXVg_4q_zsnzyNvdcg-_d3gp2if/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./peds1-questions.mp3"
+      "eyebrow": "SECTION",
+      "group": "",
+      "moreVideos": [],
+      "pdfFileId": "1qJhEae_w_Augl8njZw6onSsm4z5SGkEs",
+      "pdfUrl": "https://drive.google.com/file/d/1qJhEae_w_Augl8njZw6onSsm4z5SGkEs/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-1--History-and-examination-h5nrR9iOWdAp5gzKC",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "تاريخ الولادة والفحص — الـ٨ أجزاء بالترتيب",
+      "title": "Obstetric History and Examination",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "",
+      "videoUrl": "",
+      "key": "gyn-hist",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./peds1-summary.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 1",
-   "group": "",
-   "key": "peds-1",
-   "moreVideos": [
-    {
-     "label": "جزء ٢",
-     "url": "https://drive.google.com/file/d/16K5WHf0UujJ34RSeS8zuREPFqVJKvYEa/view"
+      "eyebrow": "Triads",
+      "group": "",
+      "moreVideos": [],
+      "pdfFileId": "",
+      "pdfUrl": "",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Triads----t87p6yMAL9rh1deGw",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "ترايادات نسا: سلس البول، الـcystocele والـrectocele",
+      "title": "Triads - مش موزعة",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "",
+      "videoUrl": "",
+      "key": "gyn-triads",
+      "audioLinks": []
     },
     {
-     "label": "جزء ٣",
-     "url": "https://drive.google.com/file/d/1eCZOgd6uf6K3Ov0W3x7IPeucjI6bXwxp/view"
+      "audioUrl": "",
+      "eyebrow": "Section · Chest examination",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "chest-exam",
+      "moreVideos": [],
+      "pdfFileId": "1EzUMJROqXYuguJMHhPEgj5nWWCVt-i6Q",
+      "pdfUrl": "https://drive.google.com/file/d/1EzUMJROqXYuguJMHhPEgj5nWWCVt-i6Q/view",
+      "remnoteUrl": "",
+      "resourceLinks": [
+        {
+          "label": "Chest findings by condition · 6 patterns",
+          "url": "https://files.instinct.com/mh00su8g6e5a-chest-findings-by-condition"
+        }
+      ],
+      "revisionUrl": "",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "فحص الصدر عند الأطفال — 58 سلايد",
+      "title": "Chest examination",
+      "updated": "2026-12-14",
+      "version": "",
+      "videoFileId": "13ObtQc2q1YYbtX_s1u3Qgt7nPx1GfqY6",
+      "videoUrl": "https://drive.google.com/file/d/13ObtQc2q1YYbtX_s1u3Qgt7nPx1GfqY6/view",
+      "audioLinks": []
     },
     {
-     "label": "جزء ٤",
-     "url": "https://drive.google.com/file/d/1qCyglC_27-AG0tOgd9Wgv7mn5KWismYx/view"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1g-JVx89egryT1r6bIqC6p4lkGziZSpOJ/view",
-   "pdfFileId": "1xJvNge9fQfI7VdSPrIdFhIr4MH005yOo",
-   "pdfUrl": "https://drive.google.com/file/d/1xJvNge9fQfI7VdSPrIdFhIr4MH005yOo/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-1--Birth-injuries-and-newborn-skin-findings-nOm3OWSirApkuHPa2",
-   "revisionUrl": "https://drive.google.com/file/d/1xMh9Uoln_g5t3HQcCwS1ljEUaT_yQqqF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "إصابات الولادة، فحص المولود، والنمو الجنيني",
-   "title": "Birth Injuries, Newborn Examination, Fetal Growth",
-   "updated": "2026-12-15",
-   "version": "v5",
-   "videoFileId": "1ALPQ3f5zWuq7SFvdBmRsnGu9VUEDf9Xn",
-   "videoReviewUrl": "https://drive.google.com/file/d/1vx-X-BV4qubiGS_dX9YZYeKGhTi7WGBv/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1ALPQ3f5zWuq7SFvdBmRsnGu9VUEDf9Xn/view"
-  },
-  {
-   "eyebrow": "Case Discussion 1",
-   "group": "",
-   "moreVideos": [],
-   "pdfFileId": "",
-   "pdfUrl": "",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-4--Pediatric-history-and-development-RKHgKFWfOkjujCdFI",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "تاريخ الطفل بالخطوات العشر، والنمو",
-   "title": "Pediatric History and Development",
-   "updated": "2026-12-13",
-   "version": "",
-   "videoFileId": "",
-   "videoUrl": "",
-   "key": "peds-4",
-   "audioLinks": []
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./fm3-nutrition-summary-short.mp3"
+      "audioLinks": [],
+      "audioUrl": "",
+      "eyebrow": "Section · Cardiac Examination",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "peds-cardiac-exam",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1-T3ej7GNqJL7xbGp3Oo8Xqt6rRH4n-40",
+      "pdfUrl": "https://drive.google.com/file/d/1-T3ej7GNqJL7xbGp3Oo8Xqt6rRH4n-40/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "",
+      "resourceLinks": [
+        {
+          "label": "Full cardiac exam PDF · Inspection, palpation & auscultation (60 pages)",
+          "url": "https://drive.google.com/file/d/16S3Y6HxoHWvWKEk3jAJbC7SLenIcmuMk/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionLinks": [],
+      "revisionUrl": "",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "أماكن السماع، أصوات القلب، ووصف الـmurmurs وتمييزها.",
+      "title": "Auscultation · Sounds & Murmurs",
+      "updated": "2026-12-22",
+      "version": "",
+      "videoDurationMinutes": "",
+      "videoFileId": "",
+      "videoReviewUrl": "",
+      "videoUrl": ""
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./fm3-nutrition-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 3",
-   "group": "",
-   "key": "fm-3",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1eQl8qMRRQvyonqjv5_aI0-aSVrX1xOnz/view",
-   "pdfFileId": "18wUEKNiGDTosBpl1giaQZNUnMw55PUzO",
-   "pdfUrl": "https://drive.google.com/file/d/18wUEKNiGDTosBpl1giaQZNUnMw55PUzO/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-3--Breastfeeding-and-infant-nutrition-dxGud8NqjCtLEbJm0",
-   "revisionUrl": "https://drive.google.com/file/d/1ka-ed_9e59H9oJTnVb8uXyHfWs8LcmRd/view",
-   "subject": "fm",
-   "subjectAr": "أسرة",
-   "subjectEn": "Family Medicine",
-   "summary": "الـ1000 يوم، أنواع اللبن، الـlatch، العشر خطوات، والفطام.",
-   "title": "Nutrition in Infants and Toddlers",
-   "updated": "2026-12-20",
-   "version": "v3",
-   "videoFileId": "1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq",
-   "videoReviewUrl": "https://drive.google.com/file/d/1thgnnc3wKeFYIbid7mX77QdUGeQBtvkB/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./fm2-newborn-summary-short.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./peds3-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة ١ إلى ١٠",
+          "url": "./peds3-questions-01-10.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة ١١ إلى ٢٠",
+          "url": "./peds3-questions-11-20.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 3",
+      "flashcardsCount": "20",
+      "flashcardsUrl": "https://drive.google.com/file/d/1nRNcHLukRtn7qojF7ynBMtQBlTh5RxpH/view",
+      "group": "",
+      "key": "peds-3",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/12FHNYydNDebgTBUow_kgt4nOGJYzFc8e/view",
+      "pdfFileId": "11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S",
+      "pdfUrl": "https://drive.google.com/file/d/11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/ak5p15LE1BOvIg8le",
+      "revisionUrl": "https://drive.google.com/file/d/1bgZZkrdM0ZGDQZ3KOmSVx-0wpStnaAjr/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "عدوى الجهاز التنفسي العلوي",
+      "title": "Upper Respiratory Tract Infections",
+      "updated": "2026-12-17",
+      "version": "v8.1",
+      "videoFileId": "18IK9KWsyBdNWU88YaCRLptDTLzwXsLvE",
+      "videoReviewUrl": "https://drive.google.com/file/d/1c6wC645vrrVCg0Z9SHAUkiR6JFFpyABS/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/18IK9KWsyBdNWU88YaCRLptDTLzwXsLvE/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./fm2-newborn-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 2",
-   "group": "",
-   "key": "fm-2",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1iIDam-OrOtBKzsQigwpAdGXjl7UMdpGU/view",
-   "pdfFileId": "1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT",
-   "pdfUrl": "https://drive.google.com/file/d/1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-2--Newborn-care-and-examination-obaV52Y7vBHTQqA0q",
-   "revisionUrl": "https://drive.google.com/file/d/1d1JUl8LKNmN_Iq68V2AQZaPAiaRph9Yf/view",
-   "subject": "fm",
-   "subjectAr": "أسرة",
-   "subjectEn": "Family Medicine",
-   "summary": "أول دقيقة وApgar، القياسات والفحص، الجلد والرضوض، الفحوص والـtriage.",
-   "title": "Clinical Assessment of the Newborn",
-   "updated": "2026-12-17",
-   "version": "v2.1",
-   "videoFileId": "14ISA5btFtc0FNLKLvGoLnpcXv_Zx6iE0",
-   "videoReviewUrl": "https://drive.google.com/file/d/19CCGUmUHKFwT1_kc11xYuEvSs4gnSqgx/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/14ISA5btFtc0FNLKLvGoLnpcXv_Zx6iE0/view"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./fm1-principles-summary-short.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./peds2-summary.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./peds2-questions.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للملخص · VIP Week 2",
+          "url": "./peds2-vip-week2-summary.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة · VIP Week 2",
+          "url": "./peds2-vip-week2-questions.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 2",
+      "group": "",
+      "key": "peds-2",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/12Ceq24_0H1mUJFIU_Rn68aMPmA4anuaT/view",
+      "pdfFileId": "1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ",
+      "pdfUrl": "https://drive.google.com/file/d/1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-3--Newborn-abdomen-jaundice-and-neonatal-infection-4DjRcHQ6U8ILtHfLb",
+      "revisionUrl": "https://drive.google.com/file/d/1wQXd2v-dF8OznD2zZbC4Rcgw9XXCT1aI/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "الجهاز الهضمي، الكبد، وعدوى المولود",
+      "title": "Gastrointestinal, Hepatobiliary and Neonatal Infections",
+      "updated": "2026-12-18",
+      "version": "v10",
+      "videoFileId": "1_UTnbnXVg_4q_zsnzyNvdcg-_d3gp2if",
+      "videoUrl": "https://drive.google.com/file/d/1_UTnbnXVg_4q_zsnzyNvdcg-_d3gp2if/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./fm1-principles-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 1",
-   "group": "",
-   "key": "fm-1",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1w3d6BjChLFcAleKPaFtSguMhDWSDlSsG/view",
-   "pdfFileId": "1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc",
-   "pdfUrl": "https://drive.google.com/file/d/1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-1--Principles-of-family-medicine-KCgD6NroBoPMWCAyq",
-   "revisionUrl": "https://drive.google.com/file/d/11s8sAIJ8LQxg5NYT56qA4MJrd5F-T3mc/view",
-   "subject": "fm",
-   "subjectAr": "أسرة",
-   "subjectEn": "Family Medicine",
-   "summary": "تعريفات طب الأسرة، الست وظايف، الست صفات، والـcounseling.",
-   "title": "Principles and Concepts in Family Medicine",
-   "updated": "2026-12-14",
-   "version": "v1",
-   "videoFileId": "1VxiOdqbljprymzp7SPfHfvXdHy0vHBeM",
-   "videoReviewUrl": "https://drive.google.com/file/d/1rYWeXYfIwALn5sIR5C0yKP_d5okUAGwl/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/1VxiOdqbljprymzp7SPfHfvXdHy0vHBeM/view"
-  },
-  {
-   "audioUrl": "",
-   "eyebrow": "Section · Sheet guide",
-   "group": "",
-   "key": "psy-hist",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1ZcY4_vdHxRU_WtbibEZTlcfkn9HGA60q/view",
-   "pdfFileId": "1B378eIuCtNYK_G8oplmhmt5hQ0gIX94p",
-   "pdfUrl": "https://drive.google.com/file/d/1B378eIuCtNYK_G8oplmhmt5hQ0gIX94p/view",
-   "remnoteUrl": "",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "إزاي تاخد psychiatric history: الشيت الرسمي بالتفصيل، مع red flags وأخطاء شائعة وchecklist للمقابلة",
-   "title": "Psychiatric History Taking - Sheet Guide",
-   "updated": "2026-12-14",
-   "version": "",
-   "videoFileId": "",
-   "videoReviewUrl": "https://drive.google.com/file/d/1-XOcaRG8fQxDuhY68F7F3fFe68n88Yac/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "",
-   "audioLinks": [
-    {
-     "label": "تسجيل المحاضرة",
-     "url": "./Psychiatry - Psychiatric History Taking (recording).m4a"
-    }
-   ]
-  },
-  {
-   "eyebrow": "GD · Exam walkthrough",
-   "group": "",
-   "moreVideos": [],
-   "pdfFileId": "",
-   "pdfUrl": "",
-   "remnoteUrl": "",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "حل الـ٢٠ سؤال بتوع GD السايكاتري، ٨:٣١",
-   "title": "Psychiatry GD - Exam Walkthrough (20 MCQs)",
-   "updated": "2026-12-14",
-   "version": "",
-   "videoFileId": "1wrCYobgL7lRL3rUSzgOTYwFd7-l-SB_U",
-   "videoUrl": "https://drive.google.com/file/d/1wrCYobgL7lRL3rUSzgOTYwFd7-l-SB_U/view",
-   "key": "psy-gd",
-   "audioLinks": []
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./psy1-signs-summary-short.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./peds1-questions.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./peds1-summary.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "key": "peds-1",
+      "moreVideos": [
+        {
+          "label": "جزء ٢",
+          "url": "https://drive.google.com/file/d/16K5WHf0UujJ34RSeS8zuREPFqVJKvYEa/view"
+        },
+        {
+          "label": "جزء ٣",
+          "url": "https://drive.google.com/file/d/1eCZOgd6uf6K3Ov0W3x7IPeucjI6bXwxp/view"
+        },
+        {
+          "label": "جزء ٤",
+          "url": "https://drive.google.com/file/d/1qCyglC_27-AG0tOgd9Wgv7mn5KWismYx/view"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1g-JVx89egryT1r6bIqC6p4lkGziZSpOJ/view",
+      "pdfFileId": "1xJvNge9fQfI7VdSPrIdFhIr4MH005yOo",
+      "pdfUrl": "https://drive.google.com/file/d/1xJvNge9fQfI7VdSPrIdFhIr4MH005yOo/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-1--Birth-injuries-and-newborn-skin-findings-nOm3OWSirApkuHPa2",
+      "revisionUrl": "https://drive.google.com/file/d/1xMh9Uoln_g5t3HQcCwS1ljEUaT_yQqqF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "إصابات الولادة، فحص المولود، والنمو الجنيني",
+      "title": "Birth Injuries, Newborn Examination, Fetal Growth",
+      "updated": "2026-12-15",
+      "version": "v5",
+      "videoFileId": "1ALPQ3f5zWuq7SFvdBmRsnGu9VUEDf9Xn",
+      "videoReviewUrl": "https://drive.google.com/file/d/1vx-X-BV4qubiGS_dX9YZYeKGhTi7WGBv/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1ALPQ3f5zWuq7SFvdBmRsnGu9VUEDf9Xn/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./psy1-signs-questions-short.mp3"
+      "eyebrow": "Case Discussion 1",
+      "group": "",
+      "moreVideos": [],
+      "pdfFileId": "",
+      "pdfUrl": "",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-4--Pediatric-history-and-development-RKHgKFWfOkjujCdFI",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "تاريخ الطفل بالخطوات العشر، والنمو",
+      "title": "Pediatric History and Development",
+      "updated": "2026-12-13",
+      "version": "",
+      "videoFileId": "",
+      "videoUrl": "",
+      "key": "peds-4",
+      "audioLinks": []
     },
     {
-     "label": "تسجيل المحاضرة",
-     "url": "./Psychiatry Lec 1 - Signs and Symptoms (recording).m4a"
-    }
-   ],
-   "audioUrl": "",
-   "eyebrow": "Lecture 1",
-   "flashcardsCount": "20",
-   "flashcardsUrl": "https://drive.google.com/file/d/1EM1ZRCmraxPXp_xYaMJnVsFQFSy7Amin/view",
-   "group": "",
-   "key": "psy-1",
-   "moreVideos": [
-    {
-     "label": "مراجعة",
-     "url": "https://drive.google.com/file/d/1V3Dm2K4cXAkmu7uXSgDBJpRbqiDrl5sD/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1m3ynzKwG3_u2piirc4lmhIy1b0pNL5Ex/view",
-   "pdfFileId": "1jj7ckipij0qMV9iC-hT0f1o8cC1sgaw4",
-   "pdfUrl": "https://drive.google.com/file/d/1jj7ckipij0qMV9iC-hT0f1o8cC1sgaw4/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psych-Lec-1--24-cards-N80TGVw6dpoEjwBFk",
-   "revisionUrl": "https://drive.google.com/file/d/19lVLLHpzXvCuGk238dOFItbeRfumyLU9/view",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "الإشارات والأعراض النفسية: ١٣ سكشن، ماركر بأرقام سلايد الهاندأوت، ورابيد ريفيو آخر كل سكشن.",
-   "title": "Signs and Symptoms of Psychiatric Disorders",
-   "updated": "2026-12-17",
-   "version": "v2",
-   "videoFileId": "11A5t7Kg4t952xThTwrE3mBi4dp14wYwB",
-   "videoReviewUrl": "https://drive.google.com/file/d/1V3Dm2K4cXAkmu7uXSgDBJpRbqiDrl5sD/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "https://drive.google.com/file/d/11A5t7Kg4t952xThTwrE3mBi4dp14wYwB/view"
-  },
-  {
-   "eyebrow": "Lecture 2",
-   "flashcardsCount": "20",
-   "group": "",
-   "moreVideos": [],
-   "pdfFileId": "1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM",
-   "pdfUrl": "https://drive.google.com/file/d/1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/PsychiatryLec2PsychiatricInterview20cards-YHmCZb7venuk5Bt9L",
-   "revisionUrl": "https://drive.google.com/file/d/1uh_ePGSu2fCVzMd1L8FFGMhH2roNF496/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "المقابلة النفسية وفحص الحالة العقلية: أخذ التاريخ، عناصر الـMSE، والصياغة وحدود تغطية الهاندأوت.",
-   "title": "Mental state examination",
-   "updated": "2026-12-22",
-   "version": "v1",
-   "videoFileId": "",
-   "videoUrl": "",
-   "key": "psy-2",
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./psy2-mse-summary.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./fm3-nutrition-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./fm3-nutrition-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 3",
+      "group": "",
+      "key": "fm-3",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1eQl8qMRRQvyonqjv5_aI0-aSVrX1xOnz/view",
+      "pdfFileId": "18wUEKNiGDTosBpl1giaQZNUnMw55PUzO",
+      "pdfUrl": "https://drive.google.com/file/d/18wUEKNiGDTosBpl1giaQZNUnMw55PUzO/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-3--Breastfeeding-and-infant-nutrition-dxGud8NqjCtLEbJm0",
+      "revisionUrl": "https://drive.google.com/file/d/1ka-ed_9e59H9oJTnVb8uXyHfWs8LcmRd/view",
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "subjectEn": "Family Medicine",
+      "summary": "الـ1000 يوم، أنواع اللبن، الـlatch، العشر خطوات، والفطام.",
+      "title": "Nutrition in Infants and Toddlers",
+      "updated": "2026-12-20",
+      "version": "v3",
+      "videoFileId": "1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq",
+      "videoReviewUrl": "https://drive.google.com/file/d/1thgnnc3wKeFYIbid7mX77QdUGeQBtvkB/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq/view"
     },
     {
-     "label": "مراجعة صوتية لأسئلة فحص الحالة العقلية",
-     "url": "./psy2-mse-questions.mp3"
-    }
-   ],
-   "museReviewUrl": "./2026-12-19_psychiatry-history-taking-rapid-review_from-Muse.pdf"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./psy3-summary-review.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./fm2-newborn-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./fm2-newborn-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 2",
+      "group": "",
+      "key": "fm-2",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1iIDam-OrOtBKzsQigwpAdGXjl7UMdpGU/view",
+      "pdfFileId": "1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT",
+      "pdfUrl": "https://drive.google.com/file/d/1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-2--Newborn-care-and-examination-obaV52Y7vBHTQqA0q",
+      "revisionUrl": "https://drive.google.com/file/d/1d1JUl8LKNmN_Iq68V2AQZaPAiaRph9Yf/view",
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "subjectEn": "Family Medicine",
+      "summary": "أول دقيقة وApgar، القياسات والفحص، الجلد والرضوض، الفحوص والـtriage.",
+      "title": "Clinical Assessment of the Newborn",
+      "updated": "2026-12-17",
+      "version": "v2.1",
+      "videoFileId": "14ISA5btFtc0FNLKLvGoLnpcXv_Zx6iE0",
+      "videoReviewUrl": "https://drive.google.com/file/d/19CCGUmUHKFwT1_kc11xYuEvSs4gnSqgx/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/14ISA5btFtc0FNLKLvGoLnpcXv_Zx6iE0/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./psy3-questions-review.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 3",
-   "flashcardsCount": "20",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "psy-3",
-   "moreVideos": [],
-   "pdfFileId": "14YC2v-iW_nRiaP6C7uziphM9SnUz_d44",
-   "pdfUrl": "https://drive.google.com/file/d/14YC2v-iW_nRiaP6C7uziphM9SnUz_d44/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psychiatry-Lecture-3--Schizophrenia-20-cards-VQKL9DQhmVtx6QPyj",
-   "remnoteButtonLabel": "RemNote (20 كارت)",
-   "revisionUrl": "",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "التفريق في الحالات، الأسباب العضوية، مقارنة المزاج بخمس نقاط، البروجنوزيس الجيد أولًا، العلاج البيوبسايكوسوشيال، الجرعات، والانتحار؛ صفحة أخيرة من التسجيل فيها ١٢ نقطة توضيحية وحالتان سريريتان.",
-   "title": "Schizophrenia & Other Psychotic Disorders",
-   "updated": "2026-12-24",
-   "version": "v5 + recording",
-   "videoFileId": "",
-   "videoUrl": "",
-   "videoRequestLabel": "اطلب فيديو",
-   "revisionLinks": [
-    {
-     "label": "ملخص المراجعة",
-     "url": "https://drive.google.com/file/d/1QCMrmlOeBPpKprzT2nDYSgSlfiqEUwrP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1lP_LrozNN4XrJFUc0oe9M9GtUb5z7tzj/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-  },
-  {
-   "audioLinks": [],
-   "eyebrow": "Lecture 4",
-   "flashcardsCount": "18",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "psy-4",
-   "moreVideos": [],
-   "pdfFileId": "1tLDZS5lzazjY4VAemr1VyuyKAAbciBKy",
-   "pdfUrl": "https://drive.google.com/file/d/1tLDZS5lzazjY4VAemr1VyuyKAAbciBKy/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psychiatry-Lecture-4--Mood-Disorders-18-cards-90RZnewDPyTTuZGGL",
-   "remnoteButtonLabel": "RemNote (18 كارت)",
-   "revisionUrl": "https://drive.google.com/file/d/1UzaPgoW252roO4zKXwaWzD3qgHlzqV6m/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "revisionButtonLabel": "ملخص المراجعة · صفحتان",
-   "subject": "psy",
-   "subjectAr": "نفسية",
-   "subjectEn": "Psychiatry",
-   "summary": "تصنيف اضطرابات المزاج، معايير الاكتئاب وثنائي القطب، التوقيت، الخطورة والعلاج.",
-   "title": "Mood Disorders",
-   "updated": "2026-12-22",
-   "version": "v1",
-   "videoFileId": "",
-   "videoUrl": "",
-   "videoRequestLabel": "اطلب فيديو"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./anes1-preop-summary-short.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./fm1-principles-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./fm1-principles-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "key": "fm-1",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1w3d6BjChLFcAleKPaFtSguMhDWSDlSsG/view",
+      "pdfFileId": "1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc",
+      "pdfUrl": "https://drive.google.com/file/d/1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-1--Principles-of-family-medicine-KCgD6NroBoPMWCAyq",
+      "revisionUrl": "https://drive.google.com/file/d/11s8sAIJ8LQxg5NYT56qA4MJrd5F-T3mc/view",
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "subjectEn": "Family Medicine",
+      "summary": "تعريفات طب الأسرة، الست وظايف، الست صفات، والـcounseling.",
+      "title": "Principles and Concepts in Family Medicine",
+      "updated": "2026-12-14",
+      "version": "v1",
+      "videoFileId": "1VxiOdqbljprymzp7SPfHfvXdHy0vHBeM",
+      "videoReviewUrl": "https://drive.google.com/file/d/1rYWeXYfIwALn5sIR5C0yKP_d5okUAGwl/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/1VxiOdqbljprymzp7SPfHfvXdHy0vHBeM/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./anes1-preop-questions-short.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 1",
-   "group": "",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1_R53Fec6dMP8LTIi96RQgkbfbYKc1XIo/view",
-   "pdfFileId": "1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D",
-   "pdfUrl": "https://drive.google.com/file/d/1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Anesthesia-Lec-1--Preoperative-assessment-and-consent-rjOXPR4HHNN4ebzaI",
-   "revisionLinks": [
-    {
-     "label": "Pre-op v3",
-     "url": "https://drive.google.com/file/d/1Dbb89GJox9y_IF9lsFxfkXGD_eDwi8lF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+      "audioUrl": "",
+      "eyebrow": "Section · Sheet guide",
+      "group": "",
+      "key": "psy-hist",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1ZcY4_vdHxRU_WtbibEZTlcfkn9HGA60q/view",
+      "pdfFileId": "1B378eIuCtNYK_G8oplmhmt5hQ0gIX94p",
+      "pdfUrl": "https://drive.google.com/file/d/1B378eIuCtNYK_G8oplmhmt5hQ0gIX94p/view",
+      "remnoteUrl": "",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "إزاي تاخد psychiatric history: الشيت الرسمي بالتفصيل، مع red flags وأخطاء شائعة وchecklist للمقابلة",
+      "title": "Psychiatric History Taking - Sheet Guide",
+      "updated": "2026-12-14",
+      "version": "",
+      "videoFileId": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1-XOcaRG8fQxDuhY68F7F3fFe68n88Yac/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "",
+      "audioLinks": [
+        {
+          "label": "تسجيل المحاضرة",
+          "url": "./Psychiatry - Psychiatric History Taking (recording).m4a"
+        }
+      ]
     },
     {
-     "label": "Consent v2",
-     "url": "https://drive.google.com/file/d/1XrrxO23MfCYJ1zOh97K5bx-MqJyYFcyP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "revisionUrl": "https://drive.google.com/file/d/1Rk_GCJ6CE8QRlGUceYDifKWBb1rpDCSb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "anes",
-   "subjectAr": "تخدير",
-   "subjectEn": "Anesthesia",
-   "summary": "التقييم قبل العملية، والموافقة على التخدير والجراحة: شروطها، الأهلية والظروف الخاصة.",
-   "title": "Pre-operative Assessment and Consent",
-   "updated": "2026-12-16",
-   "version": "",
-   "videoFileId": "",
-   "videoReviewUrl": "https://drive.google.com/file/d/1hs0t3Kj_nZXS72gtC0FZFZY3vrW0yVZ_/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "",
-   "key": "anes-1"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./dm4-management-summary-short.mp3"
+      "eyebrow": "GD · Exam walkthrough",
+      "group": "",
+      "moreVideos": [],
+      "pdfFileId": "",
+      "pdfUrl": "",
+      "remnoteUrl": "",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "حل الـ٢٠ سؤال بتوع GD السايكاتري، ٨:٣١",
+      "title": "Psychiatry GD - Exam Walkthrough (20 MCQs)",
+      "updated": "2026-12-14",
+      "version": "",
+      "videoFileId": "1wrCYobgL7lRL3rUSzgOTYwFd7-l-SB_U",
+      "videoUrl": "https://drive.google.com/file/d/1wrCYobgL7lRL3rUSzgOTYwFd7-l-SB_U/view",
+      "key": "psy-gd",
+      "audioLinks": []
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./dm4-management-questions-short.mp3"
-    }
-   ],
-   "audioUrl": "",
-   "eyebrow": "Lecture 4",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "moreVideos": [],
-   "museReviewUrl": "https://drive.google.com/file/d/1_hPq5BldL1THoGgPqBFnGi3F3W5DOaI4/view",
-   "pdfFileId": "1jRQKpAKzbYMY6v_muogxuPotKUF0luFv",
-   "pdfUrl": "https://drive.google.com/file/d/1jRQKpAKzbYMY6v_muogxuPotKUF0luFv/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-4--Management-of-diabetes-mellitus-oral-and-injectable-therapy-GlqdzB9xMTr123Plf",
-   "revisionUrl": "https://drive.google.com/file/d/1DIXbfCKESqCcL-0D0HDobd3sSZMgnhto/view",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "العلاج الفموي والحقن في السكري من النوع الثاني، واختيار الفئات وخوارزمية 2026.",
-   "title": "Management of Diabetes Mellitus",
-   "updated": "2026-12-16",
-   "version": "v5",
-   "videoFileId": "",
-   "videoPending": "",
-   "videoReviewUrl": "https://drive.google.com/file/d/1FJFVEP1xscNW3LqCLEH95WVRBfD2Kg1l/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "videoUrl": "",
-   "key": "im-4"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./pituitary-summary-6210c7b7.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./psy1-signs-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./psy1-signs-questions-short.mp3"
+        },
+        {
+          "label": "تسجيل المحاضرة",
+          "url": "./Psychiatry Lec 1 - Signs and Symptoms (recording).m4a"
+        }
+      ],
+      "audioUrl": "",
+      "eyebrow": "Lecture 1",
+      "flashcardsCount": "20",
+      "flashcardsUrl": "https://drive.google.com/file/d/1EM1ZRCmraxPXp_xYaMJnVsFQFSy7Amin/view",
+      "group": "",
+      "key": "psy-1",
+      "moreVideos": [
+        {
+          "label": "مراجعة",
+          "url": "https://drive.google.com/file/d/1V3Dm2K4cXAkmu7uXSgDBJpRbqiDrl5sD/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1m3ynzKwG3_u2piirc4lmhIy1b0pNL5Ex/view",
+      "pdfFileId": "1jj7ckipij0qMV9iC-hT0f1o8cC1sgaw4",
+      "pdfUrl": "https://drive.google.com/file/d/1jj7ckipij0qMV9iC-hT0f1o8cC1sgaw4/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psych-Lec-1--24-cards-N80TGVw6dpoEjwBFk",
+      "revisionUrl": "https://drive.google.com/file/d/19lVLLHpzXvCuGk238dOFItbeRfumyLU9/view",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "الإشارات والأعراض النفسية: ١٣ سكشن، ماركر بأرقام سلايد الهاندأوت، ورابيد ريفيو آخر كل سكشن.",
+      "title": "Signs and Symptoms of Psychiatric Disorders",
+      "updated": "2026-12-17",
+      "version": "v2",
+      "videoFileId": "11A5t7Kg4t952xThTwrE3mBi4dp14wYwB",
+      "videoReviewUrl": "https://drive.google.com/file/d/1V3Dm2K4cXAkmu7uXSgDBJpRbqiDrl5sD/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "https://drive.google.com/file/d/11A5t7Kg4t952xThTwrE3mBi4dp14wYwB/view"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./pituitary-questions-4e9c091c.mp3"
-    }
-   ],
-   "audioUrl": "",
-   "eyebrow": "Lecture 5",
-   "flashcardsCount": "13",
-   "flashcardsUrl": "",
-   "group": "Handout: Lec. 4",
-   "key": "im-5",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢٣ دقيقة)",
-     "url": "https://drive.google.com/file/d/1Erqsr7swPfGIa3ASWgGg5lg-Tto32CVJ/view"
-    }
-   ],
-   "museReviewUrl": "https://drive.google.com/file/d/1-IEbh_Grc74jwLYDCFlkCXrrSck_splg/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "pdfFileId": "165220Oz7JeWVmgC33j3ffpdQEUQK-bWL",
-   "pdfUrl": "https://drive.google.com/file/d/165220Oz7JeWVmgC33j3ffpdQEUQK-bWL/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pituitary-Disorders-PP7Z1WWr5Pd6KsaHJ",
-   "revisionLinks": [],
-   "revisionUrl": "https://drive.google.com/file/d/1Ngc-KCb2lRqC2lT9e4O5fQw1XEPTyU-W/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "الغدة النخامية، ضخامة الأطراف، نقص الهرمونات، والسكري الكاذب؛ التشخيص والعلاج لكل محور.",
-   "title": "Pituitary Disorders",
-   "updated": "2026-12-21",
-   "version": "v3-corrected",
-   "videoDurationMinutes": "21",
-   "videoFileId": "1WwspGHNUuM4ZAwwJi1-f8CKfKr7JuLPA",
-   "videoReviewUrl": "",
-   "videoUrl": "https://drive.google.com/file/d/1WwspGHNUuM4ZAwwJi1-f8CKfKr7JuLPA/view"
-  },
-  {
-   "audioLinks": [],
-   "audioUrl": "",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢١ دقيقة)",
-     "url": "https://drive.google.com/file/d/1bBbreq-_MiYnpNP9dY14rQZQQ3GmJAMV/view"
-    }
-   ],
-   "pdfFileId": "",
-   "remnoteUrl": "",
-   "revisionLinks": [],
-   "revisionUrl": "",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "updated": "2026-12-29",
-   "videoFileId": "",
-   "videoRequestLabel": "اطلب فيديو",
-   "videoUrl": "",
-   "eyebrow": "Lecture 6",
-   "key": "im-6-hyperthyroidism",
-   "pdfUrl": "./im-06-hyperthyroidism-thyrotoxicosis-2026.pdf",
-   "summary": "Dr Salah Argoon · Causes, Graves' disease, diagnosis, treatment and complications of thyrotoxicosis.",
-   "title": "Hyperthyroidism (Thyrotoxicosis)",
-   "version": "2026 · 12 pages"
-  },
-  {
-   "audioLinks": [],
-   "audioUrl": "",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢٣ دقيقة)",
-     "url": "https://drive.google.com/file/d/1dQlHY-DQ7LJbJsiIqVQvPhr3Z_WYc9E9/view"
-    }
-   ],
-   "pdfFileId": "",
-   "remnoteUrl": "",
-   "revisionLinks": [],
-   "revisionUrl": "",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "updated": "2026-12-29",
-   "videoFileId": "",
-   "videoRequestLabel": "اطلب فيديو",
-   "videoUrl": "",
-   "eyebrow": "Lecture 7",
-   "key": "im-7-hypothyroidism",
-   "pdfUrl": "./im-07-hypothyroidism-2026.pdf",
-   "summary": "Dr Salah Argoon · Causes, clinical findings, diagnosis, treatment, subclinical disease and myxoedema coma.",
-   "title": "Hypothyroidism",
-   "version": "2026 · 10 pages"
-  },
-  {
-   "audioLinks": [],
-   "audioUrl": "",
-   "eyebrow": "Reference",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1gMAbmtCSwfp-Pljgj5T3ERV6PeZ8BStQ",
-   "pdfUrl": "https://drive.google.com/file/d/1gMAbmtCSwfp-Pljgj5T3ERV6PeZ8BStQ/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "",
-   "revisionLinks": [],
-   "revisionUrl": "",
-   "subject": "im",
-   "subjectAr": "باطنة",
-   "subjectEn": "Internal Medicine",
-   "summary": "تنظيم الكالسيوم واضطرابات الغدة جار الدرقية، مع تصحيح موثّق لخطأ السلايد ٣.",
-   "title": "The Parathyroid Gland",
-   "updated": "2026-12-27",
-   "version": "v3",
-   "videoDurationMinutes": "",
-   "videoFileId": "",
-   "videoPending": "",
-   "videoReviewUrl": "",
-   "videoUrl": "",
-   "key": "im-6"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./gyn3c-prenatal-summary-short.mp3"
+      "eyebrow": "Lecture 2",
+      "flashcardsCount": "20",
+      "group": "",
+      "moreVideos": [],
+      "pdfFileId": "1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM",
+      "pdfUrl": "https://drive.google.com/file/d/1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/PsychiatryLec2PsychiatricInterview20cards-YHmCZb7venuk5Bt9L",
+      "revisionUrl": "https://drive.google.com/file/d/1uh_ePGSu2fCVzMd1L8FFGMhH2roNF496/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "المقابلة النفسية وفحص الحالة العقلية: أخذ التاريخ، عناصر الـMSE، والصياغة وحدود تغطية الهاندأوت.",
+      "title": "Mental state examination",
+      "updated": "2026-12-22",
+      "version": "v1",
+      "videoFileId": "",
+      "videoUrl": "",
+      "key": "psy-2",
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./psy2-mse-summary.mp3"
+        },
+        {
+          "label": "مراجعة صوتية لأسئلة فحص الحالة العقلية",
+          "url": "./psy2-mse-questions.mp3"
+        }
+      ],
+      "museReviewUrl": "./2026-12-19_psychiatry-history-taking-rapid-review_from-Muse.pdf"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./gyn3c-prenatal-questions-short.mp3"
-    }
-   ],
-   "audioUrl": "",
-   "eyebrow": "Lecture 3c",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (١٦ دقيقة)",
-     "url": "https://drive.google.com/file/d/1Vr4ooSZ83TtMRFwYPq62qZBE93JacN4T/view"
-    }
-   ],
-   "pdfFileId": "1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi",
-   "pdfUrl": "https://drive.google.com/file/d/1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "",
-   "revisionLinks": [
-    {
-     "label": "مراجعة 3c · صفحتان",
-     "url": "https://drive.google.com/file/d/1kjtpBd729SOeXGIYeK7F_PyYMAJZu0ch/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "revisionUrl": "https://drive.google.com/file/d/1qo6oybRQweBfsJkRdm8ArcOkQqNcq28c/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "تدبير الحمل الطبيعي: تأكيد الحمل وتأريخه، تقييم الزيارة الأولى، علامات الثلث، الشكاوى الشائعة، وعلامات الخطر والتطعيمات.",
-   "title": "Prenatal Management of the Normal Pregnancy",
-   "updated": "2026-12-17",
-   "version": "",
-   "videoFileId": "",
-   "videoPending": "",
-   "videoUrl": "",
-   "key": "gyn-3c"
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "شرح صوتي كامل · 19:11",
-     "url": "./gyn4-explanation-full.mp3"
-    }
-   ],
-   "audioUrl": "",
-   "eyebrow": "Lecture 4",
-   "flashcardsCount": "",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "gyn-4",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1o8d4ahM9_4Lu6EOjIPqcgXpZcjrJ9iSP",
-   "pdfUrl": "https://drive.google.com/file/d/1o8d4ahM9_4Lu6EOjIPqcgXpZcjrJ9iSP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "",
-   "resourceLinks": [
-    {
-     "label": "بنك الأسئلة (QBank · v2)",
-     "url": "https://drive.google.com/file/d/1908JdI207xHGdWXo-Uj8hKsbJxfsb2Le/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./psy3-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./psy3-questions-review.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 3",
+      "flashcardsCount": "20",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "psy-3",
+      "moreVideos": [],
+      "pdfFileId": "14YC2v-iW_nRiaP6C7uziphM9SnUz_d44",
+      "pdfUrl": "https://drive.google.com/file/d/14YC2v-iW_nRiaP6C7uziphM9SnUz_d44/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psychiatry-Lecture-3--Schizophrenia-20-cards-VQKL9DQhmVtx6QPyj",
+      "remnoteButtonLabel": "RemNote (20 كارت)",
+      "revisionUrl": "",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "التفريق في الحالات، الأسباب العضوية، مقارنة المزاج بخمس نقاط، البروجنوزيس الجيد أولًا، العلاج البيوبسايكوسوشيال، الجرعات، والانتحار؛ صفحة أخيرة من التسجيل فيها ١٢ نقطة توضيحية وحالتان سريريتان.",
+      "title": "Schizophrenia & Other Psychotic Disorders",
+      "updated": "2026-12-24",
+      "version": "v5 + recording",
+      "videoFileId": "",
+      "videoUrl": "",
+      "videoRequestLabel": "اطلب فيديو",
+      "revisionLinks": [
+        {
+          "label": "ملخص المراجعة",
+          "url": "https://drive.google.com/file/d/1QCMrmlOeBPpKprzT2nDYSgSlfiqEUwrP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1lP_LrozNN4XrJFUc0oe9M9GtUb5z7tzj/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
     },
     {
-     "label": "التفريغ النصي (Gemini، غير مُراجع)",
-     "url": "https://drive.google.com/file/d/1gZoGWDp_VssTOCEYEeFO15EjePTX66b5/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+      "audioLinks": [],
+      "eyebrow": "Lecture 4",
+      "flashcardsCount": "18",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "psy-4",
+      "moreVideos": [],
+      "pdfFileId": "1tLDZS5lzazjY4VAemr1VyuyKAAbciBKy",
+      "pdfUrl": "https://drive.google.com/file/d/1tLDZS5lzazjY4VAemr1VyuyKAAbciBKy/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Psychiatry-Lecture-4--Mood-Disorders-18-cards-90RZnewDPyTTuZGGL",
+      "remnoteButtonLabel": "RemNote (18 كارت)",
+      "revisionUrl": "https://drive.google.com/file/d/1UzaPgoW252roO4zKXwaWzD3qgHlzqV6m/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "revisionButtonLabel": "ملخص المراجعة · صفحتان",
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "subjectEn": "Psychiatry",
+      "summary": "تصنيف اضطرابات المزاج، معايير الاكتئاب وثنائي القطب، التوقيت، الخطورة والعلاج.",
+      "title": "Mood Disorders",
+      "updated": "2026-12-22",
+      "version": "v1",
+      "videoFileId": "",
+      "videoUrl": "",
+      "videoRequestLabel": "اطلب فيديو"
     },
     {
-     "label": "تسجيل المحاضرة (MP3 مضغوط)",
-     "url": "https://drive.google.com/file/d/1yIPh8NrOSrwABlqX2KX--q_DBkpa6_8u/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ],
-   "revisionLinks": [
-    {
-     "label": "ملخص المراجعة",
-     "url": "./OBGYN-failed-pregnancy-GTN-companion-2026-12-30.pdf"
-    }
-   ],
-   "revisionUrl": "",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "فشل الحمل وأورام الأرومة الغاذية الحملية",
-   "title": "Failed Pregnancy & GTN",
-   "updated": "2026-12-21",
-   "version": "v6",
-   "videoDurationMinutes": "",
-   "videoFileId": "",
-   "videoPending": "",
-   "videoReviewUrl": "",
-   "videoUrl": ""
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./gyn5-summary-review.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./anes1-preop-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./anes1-preop-questions-short.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1_R53Fec6dMP8LTIi96RQgkbfbYKc1XIo/view",
+      "pdfFileId": "1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D",
+      "pdfUrl": "https://drive.google.com/file/d/1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Anesthesia-Lec-1--Preoperative-assessment-and-consent-rjOXPR4HHNN4ebzaI",
+      "revisionLinks": [
+        {
+          "label": "Pre-op v3",
+          "url": "https://drive.google.com/file/d/1Dbb89GJox9y_IF9lsFxfkXGD_eDwi8lF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        },
+        {
+          "label": "Consent v2",
+          "url": "https://drive.google.com/file/d/1XrrxO23MfCYJ1zOh97K5bx-MqJyYFcyP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionUrl": "https://drive.google.com/file/d/1Rk_GCJ6CE8QRlGUceYDifKWBb1rpDCSb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "subjectEn": "Anesthesia",
+      "summary": "التقييم قبل العملية، والموافقة على التخدير والجراحة: شروطها، الأهلية والظروف الخاصة.",
+      "title": "Pre-operative Assessment and Consent",
+      "updated": "2026-12-16",
+      "version": "",
+      "videoFileId": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1hs0t3Kj_nZXS72gtC0FZFZY3vrW0yVZ_/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "",
+      "key": "anes-1"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./gyn5-questions-review.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 5",
-   "flashcardsCount": "22",
-   "group": "",
-   "key": "gyn-5",
-   "moreVideos": [
-    {
-     "label": "فيديو الشرح (٢١ دقيقة)",
-     "url": "https://drive.google.com/file/d/1eydEKpjHrSjLfULqMzwTmDKdDCjyO1lo/view"
-    }
-   ],
-   "pdfFileId": "1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4",
-   "pdfUrl": "https://drive.google.com/file/d/1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Late-Pregnancy-Bleeding-22-cards-3v62B7A56usy0X95T",
-   "revisionLinks": [],
-   "revisionUrl": "https://drive.google.com/file/d/1_iwsjxD7Ismn8Eyul1iKkJZsfldcWb-V/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "النزيف في آخر الحمل: الانفصال، المنزاحة، الـaccreta، vasa previa، وتمزق الرحم.",
-   "title": "Late Pregnancy Bleeding",
-   "updated": "2026-12-30",
-   "version": "v2",
-   "museReviewUrl": "https://drive.google.com/file/d/1ASnRoyLGlahYhfhxe7ukQlcUJ044p14B/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-  },
-  {
-   "audioLinks": [],
-   "eyebrow": "Lecture 6",
-   "flashcardsCount": "21",
-   "group": "",
-   "key": "gyn-6",
-   "moreVideos": [],
-   "pdfFileId": "1xn5M2NGSB9kM6E2NR1ZdZ3WuSNzIJ4J7",
-   "pdfUrl": "https://drive.google.com/file/d/1xn5M2NGSB9kM6E2NR1ZdZ3WuSNzIJ4J7/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-6--Obstetric-Complications-21-cards-mMyYdelpHCgy25pWp",
-   "revisionLinks": [],
-   "revisionUrl": "https://drive.google.com/file/d/1oba7M_D_yHUKWPLJvyJ7vkBiuFK-JXMR/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "قصور عنق الرحم، الحمل المتعدد، وعدم التوافق المناعي (Rh).",
-   "title": "Obstetric Complications",
-   "updated": "2026-12-21",
-   "version": "v1"
-  },
-  {
-   "audioLinks": [],
-   "eyebrow": "Lecture 7",
-   "flashcardsCount": "24",
-   "group": "",
-   "key": "gyn-7",
-   "moreVideos": [],
-   "pdfFileId": "1JVw6auwUMziqPUuGyyGVlXPPAbA_YNoW",
-   "pdfUrl": "https://drive.google.com/file/d/1JVw6auwUMziqPUuGyyGVlXPPAbA_YNoW/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-7--Preterm-PROM-Postterm-and-Fetal-Growth-24-cards-DbKtLjUvaSf9PpsZc",
-   "revisionLinks": [],
-   "revisionUrl": "https://drive.google.com/file/d/1L8ZhO6G6KwQlc90YTel7kRHGxePNRnPC/view",
-   "subject": "gyn",
-   "subjectAr": "نسا",
-   "subjectEn": "OB/GYN",
-   "summary": "الولادة المبكرة، تمزق الأغشية، الحمل بعد الميعاد، وتأخر/زيادة نمو الجنين.",
-   "title": "Preterm Labour, PROM & Post-term · Fetal Growth",
-   "updated": "2026-12-21",
-   "version": "v1"
-  },
-  {
-   "audioLinks": [],
-   "eyebrow": "Lecture 5",
-   "group": "",
-   "key": "peds-5",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY",
-   "pdfUrl": "https://drive.google.com/file/d/1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-5--Flashcards-18-cards-mki7p3OUYN6NX9Oc2",
-   "revisionUrl": "https://drive.google.com/file/d/1VnQvrmOSHzuo87rwIRWbPl3hy6Is37or/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "الشفة المشقوقة، الإسهال الحاد والمزمن، الـ12 مضاعفة، تقييم الجفاف وأنواعه، الـORS والسوائل الوريدية بمراحلها، والتغذية والزنك.",
-   "title": "Diarrhea and Fluid Therapy in Children",
-   "updated": "2026-12-20",
-   "version": "v1",
-   "videoFileId": "",
-   "videoUrl": "",
-   "resourceLinks": [
-    {
-     "label": "سلايدات المحاضرة",
-     "url": "https://drive.google.com/file/d/1uGj9ajbBWQ8-b3gr_pUU-FRSHRseQD9a/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-    }
-   ]
-  },
-  {
-   "audioLinks": [],
-   "eyebrow": "Lecture 6",
-   "group": "",
-   "key": "peds-6",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "pdfFileId": "1_E6KOMjbPhqx1kCN0txNfZZCzzQIA3pF",
-   "pdfUrl": "https://drive.google.com/file/d/1_E6KOMjbPhqx1kCN0txNfZZCzzQIA3pF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-6--Flashcards-18-cards-sEHPusUFxXG0avvTA",
-   "revisionUrl": "https://drive.google.com/file/d/1WxNHuZxQubEDI7ajbOyV9xoBc4pGB5NC/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "القيء وأسبابه الستة (EA/TEF، GERD، البواب، انسداد الاثنا عشر، malrotation وvolvulus، meconium ileus)، الدم في البراز وMeckel والتداخل، والإمساك الوظيفي وHirschsprung.",
-   "title": "Gastrointestinal Symptoms",
-   "updated": "2026-12-20",
-   "version": "v1",
-   "videoFileId": "",
-   "videoUrl": ""
-  },
-  {
-   "audioLinks": [
-    {
-     "label": "مراجعة صوتية للملخص",
-     "url": "./peds4-summary-review.mp3"
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./dm4-management-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./dm4-management-questions-short.mp3"
+        }
+      ],
+      "audioUrl": "",
+      "eyebrow": "Lecture 4",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1_hPq5BldL1THoGgPqBFnGi3F3W5DOaI4/view",
+      "pdfFileId": "1jRQKpAKzbYMY6v_muogxuPotKUF0luFv",
+      "pdfUrl": "https://drive.google.com/file/d/1jRQKpAKzbYMY6v_muogxuPotKUF0luFv/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/IM-Lec-4--Management-of-diabetes-mellitus-oral-and-injectable-therapy-GlqdzB9xMTr123Plf",
+      "revisionUrl": "https://drive.google.com/file/d/1DIXbfCKESqCcL-0D0HDobd3sSZMgnhto/view",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "العلاج الفموي والحقن في السكري من النوع الثاني، واختيار الفئات وخوارزمية 2026.",
+      "title": "Management of Diabetes Mellitus",
+      "updated": "2026-12-16",
+      "version": "v5",
+      "videoFileId": "",
+      "videoPending": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1FJFVEP1xscNW3LqCLEH95WVRBfD2Kg1l/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "",
+      "key": "im-4"
     },
     {
-     "label": "مراجعة صوتية للأسئلة",
-     "url": "./peds4-questions-review.mp3"
-    }
-   ],
-   "eyebrow": "Lecture 4",
-   "flashcardsCount": "18",
-   "flashcardsUrl": "",
-   "group": "",
-   "key": "peds-4lec",
-   "moreVideos": [],
-   "museReviewUrl": "",
-   "note": "v6: image audit fixes. The CF chest film on p9 was a text slide; it is now slide 55's hyperinflation/bronchiectasis CXR. CFTR and lobar captions corrected. 12 pages, 12 images (10 handout + 2 external licensed), 4 trees.",
-   "pdfFileId": "19xu_Im48uYCAf4370HEoi02YcKzZc-xE",
-   "pdfUrl": "https://drive.google.com/file/d/19xu_Im48uYCAf4370HEoi02YcKzZc-xE/view",
-   "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-4--Flashcards-18-cards-kwEysBv8RqPYECiNX",
-   "revisionLinks": [
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./pituitary-summary-6210c7b7.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./pituitary-questions-4e9c091c.mp3"
+        }
+      ],
+      "audioUrl": "",
+      "eyebrow": "Lecture 5",
+      "flashcardsCount": "13",
+      "flashcardsUrl": "",
+      "group": "Handout: Lec. 4",
+      "key": "im-5",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٣ دقيقة)",
+          "url": "https://drive.google.com/file/d/1Erqsr7swPfGIa3ASWgGg5lg-Tto32CVJ/view"
+        }
+      ],
+      "museReviewUrl": "https://drive.google.com/file/d/1-IEbh_Grc74jwLYDCFlkCXrrSck_splg/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "pdfFileId": "165220Oz7JeWVmgC33j3ffpdQEUQK-bWL",
+      "pdfUrl": "https://drive.google.com/file/d/165220Oz7JeWVmgC33j3ffpdQEUQK-bWL/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pituitary-Disorders-PP7Z1WWr5Pd6KsaHJ",
+      "revisionLinks": [],
+      "revisionUrl": "https://drive.google.com/file/d/1Ngc-KCb2lRqC2lT9e4O5fQw1XEPTyU-W/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "الغدة النخامية، ضخامة الأطراف، نقص الهرمونات، والسكري الكاذب؛ التشخيص والعلاج لكل محور.",
+      "title": "Pituitary Disorders",
+      "updated": "2026-12-21",
+      "version": "v3-corrected",
+      "videoDurationMinutes": "21",
+      "videoFileId": "1WwspGHNUuM4ZAwwJi1-f8CKfKr7JuLPA",
+      "videoReviewUrl": "",
+      "videoUrl": "https://drive.google.com/file/d/1WwspGHNUuM4ZAwwJi1-f8CKfKr7JuLPA/view"
+    },
     {
-     "label": "اللي الدكتور ركز عليه · صفحة واحدة",
-     "url": "https://drive.google.com/file/d/1jd6ZXI1W_0__-jsFLeyWfyU56XSmxP1D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+      "audioLinks": [],
+      "audioUrl": "",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢١ دقيقة)",
+          "url": "https://drive.google.com/file/d/1bBbreq-_MiYnpNP9dY14rQZQQ3GmJAMV/view"
+        }
+      ],
+      "pdfFileId": "",
+      "remnoteUrl": "",
+      "revisionLinks": [],
+      "revisionUrl": "",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "updated": "2026-12-29",
+      "videoFileId": "",
+      "videoRequestLabel": "اطلب فيديو",
+      "videoUrl": "",
+      "eyebrow": "Lecture 6",
+      "key": "im-6-hyperthyroidism",
+      "pdfUrl": "./im-06-hyperthyroidism-thyrotoxicosis-2026.pdf",
+      "summary": "Dr Salah Argoon · Causes, Graves' disease, diagnosis, treatment and complications of thyrotoxicosis.",
+      "title": "Hyperthyroidism (Thyrotoxicosis)",
+      "version": "2026 · 12 pages"
+    },
+    {
+      "audioLinks": [],
+      "audioUrl": "",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢٣ دقيقة)",
+          "url": "https://drive.google.com/file/d/1dQlHY-DQ7LJbJsiIqVQvPhr3Z_WYc9E9/view"
+        }
+      ],
+      "pdfFileId": "",
+      "remnoteUrl": "",
+      "revisionLinks": [],
+      "revisionUrl": "",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "updated": "2026-12-29",
+      "videoFileId": "",
+      "videoRequestLabel": "اطلب فيديو",
+      "videoUrl": "",
+      "eyebrow": "Lecture 7",
+      "key": "im-7-hypothyroidism",
+      "pdfUrl": "./im-07-hypothyroidism-2026.pdf",
+      "summary": "Dr Salah Argoon · Causes, clinical findings, diagnosis, treatment, subclinical disease and myxoedema coma.",
+      "title": "Hypothyroidism",
+      "version": "2026 · 10 pages"
+    },
+    {
+      "audioLinks": [],
+      "audioUrl": "",
+      "eyebrow": "Reference",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1gMAbmtCSwfp-Pljgj5T3ERV6PeZ8BStQ",
+      "pdfUrl": "https://drive.google.com/file/d/1gMAbmtCSwfp-Pljgj5T3ERV6PeZ8BStQ/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "",
+      "revisionLinks": [],
+      "revisionUrl": "",
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "subjectEn": "Internal Medicine",
+      "summary": "تنظيم الكالسيوم واضطرابات الغدة جار الدرقية، مع تصحيح موثّق لخطأ السلايد ٣.",
+      "title": "The Parathyroid Gland",
+      "updated": "2026-12-27",
+      "version": "v3",
+      "videoDurationMinutes": "",
+      "videoFileId": "",
+      "videoPending": "",
+      "videoReviewUrl": "",
+      "videoUrl": "",
+      "key": "im-6"
+    },
+    {
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn3c-prenatal-summary-short.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn3c-prenatal-questions-short.mp3"
+        }
+      ],
+      "audioUrl": "",
+      "eyebrow": "Lecture 3c",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (١٦ دقيقة)",
+          "url": "https://drive.google.com/file/d/1Vr4ooSZ83TtMRFwYPq62qZBE93JacN4T/view"
+        }
+      ],
+      "pdfFileId": "1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi",
+      "pdfUrl": "https://drive.google.com/file/d/1-DIkdvNXTHwSZjnUa5x0tDwEe3zM_Tpi/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "",
+      "revisionLinks": [
+        {
+          "label": "مراجعة 3c · صفحتان",
+          "url": "https://drive.google.com/file/d/1kjtpBd729SOeXGIYeK7F_PyYMAJZu0ch/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionUrl": "https://drive.google.com/file/d/1qo6oybRQweBfsJkRdm8ArcOkQqNcq28c/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "تدبير الحمل الطبيعي: تأكيد الحمل وتأريخه، تقييم الزيارة الأولى، علامات الثلث، الشكاوى الشائعة، وعلامات الخطر والتطعيمات.",
+      "title": "Prenatal Management of the Normal Pregnancy",
+      "updated": "2026-12-17",
+      "version": "",
+      "videoFileId": "",
+      "videoPending": "",
+      "videoUrl": "",
+      "key": "gyn-3c"
+    },
+    {
+      "audioLinks": [
+        {
+          "label": "شرح صوتي كامل · 19:11",
+          "url": "./gyn4-explanation-full.mp3"
+        }
+      ],
+      "audioUrl": "",
+      "eyebrow": "Lecture 4",
+      "flashcardsCount": "",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "gyn-4",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1o8d4ahM9_4Lu6EOjIPqcgXpZcjrJ9iSP",
+      "pdfUrl": "https://drive.google.com/file/d/1o8d4ahM9_4Lu6EOjIPqcgXpZcjrJ9iSP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "",
+      "resourceLinks": [
+        {
+          "label": "بنك الأسئلة (QBank · v2)",
+          "url": "https://drive.google.com/file/d/1908JdI207xHGdWXo-Uj8hKsbJxfsb2Le/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        },
+        {
+          "label": "التفريغ النصي (Gemini، غير مُراجع)",
+          "url": "https://drive.google.com/file/d/1gZoGWDp_VssTOCEYEeFO15EjePTX66b5/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        },
+        {
+          "label": "تسجيل المحاضرة (MP3 مضغوط)",
+          "url": "https://drive.google.com/file/d/1yIPh8NrOSrwABlqX2KX--q_DBkpa6_8u/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionLinks": [],
+      "revisionUrl": "",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "فشل الحمل وأورام الأرومة الغاذية الحملية",
+      "title": "Failed Pregnancy & GTN",
+      "updated": "2026-12-21",
+      "version": "v6",
+      "videoDurationMinutes": "",
+      "videoFileId": "",
+      "videoPending": "",
+      "videoReviewUrl": "",
+      "videoUrl": ""
+    },
+    {
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./gyn5-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./gyn5-questions-review.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 5",
+      "flashcardsCount": "22",
+      "group": "",
+      "key": "gyn-5",
+      "moreVideos": [
+        {
+          "label": "فيديو الشرح (٢١ دقيقة)",
+          "url": "https://drive.google.com/file/d/1eydEKpjHrSjLfULqMzwTmDKdDCjyO1lo/view"
+        }
+      ],
+      "pdfFileId": "1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4",
+      "pdfUrl": "https://drive.google.com/file/d/1RxqSXG0xM1jZFoOe4ke88GYdX_-fA2s4/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-5--Late-Pregnancy-Bleeding-22-cards-3v62B7A56usy0X95T",
+      "revisionLinks": [],
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "النزيف في آخر الحمل: الانفصال، المنزاحة، الـaccreta، vasa previa، وتمزق الرحم.",
+      "title": "Late Pregnancy Bleeding",
+      "updated": "2026-12-30",
+      "version": "v2",
+      "museReviewUrl": "https://drive.google.com/file/d/1ASnRoyLGlahYhfhxe7ukQlcUJ044p14B/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 6",
+      "flashcardsCount": "21",
+      "group": "",
+      "key": "gyn-6",
+      "moreVideos": [],
+      "pdfFileId": "1xn5M2NGSB9kM6E2NR1ZdZ3WuSNzIJ4J7",
+      "pdfUrl": "https://drive.google.com/file/d/1xn5M2NGSB9kM6E2NR1ZdZ3WuSNzIJ4J7/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-6--Obstetric-Complications-21-cards-mMyYdelpHCgy25pWp",
+      "revisionLinks": [],
+      "revisionUrl": "https://drive.google.com/file/d/1oba7M_D_yHUKWPLJvyJ7vkBiuFK-JXMR/view",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "قصور عنق الرحم، الحمل المتعدد، وعدم التوافق المناعي (Rh).",
+      "title": "Obstetric Complications",
+      "updated": "2026-12-21",
+      "version": "v1"
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 7",
+      "flashcardsCount": "24",
+      "group": "",
+      "key": "gyn-7",
+      "moreVideos": [],
+      "pdfFileId": "1JVw6auwUMziqPUuGyyGVlXPPAbA_YNoW",
+      "pdfUrl": "https://drive.google.com/file/d/1JVw6auwUMziqPUuGyyGVlXPPAbA_YNoW/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-7--Preterm-PROM-Postterm-and-Fetal-Growth-24-cards-DbKtLjUvaSf9PpsZc",
+      "revisionLinks": [],
+      "revisionUrl": "https://drive.google.com/file/d/1L8ZhO6G6KwQlc90YTel7kRHGxePNRnPC/view",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "summary": "الولادة المبكرة، تمزق الأغشية، الحمل بعد الميعاد، وتأخر/زيادة نمو الجنين.",
+      "title": "Preterm Labour, PROM & Post-term · Fetal Growth",
+      "updated": "2026-12-21",
+      "version": "v1"
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 5",
+      "group": "",
+      "key": "peds-5",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY",
+      "pdfUrl": "https://drive.google.com/file/d/1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-5--Flashcards-18-cards-mki7p3OUYN6NX9Oc2",
+      "revisionUrl": "https://drive.google.com/file/d/1VnQvrmOSHzuo87rwIRWbPl3hy6Is37or/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "الشفة المشقوقة، الإسهال الحاد والمزمن، الـ12 مضاعفة، تقييم الجفاف وأنواعه، الـORS والسوائل الوريدية بمراحلها، والتغذية والزنك.",
+      "title": "Diarrhea and Fluid Therapy in Children",
+      "updated": "2026-12-20",
+      "version": "v1",
+      "videoFileId": "",
+      "videoUrl": "",
+      "resourceLinks": [
+        {
+          "label": "سلايدات المحاضرة",
+          "url": "https://drive.google.com/file/d/1uGj9ajbBWQ8-b3gr_pUU-FRSHRseQD9a/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ]
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 6",
+      "group": "",
+      "key": "peds-6",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "pdfFileId": "1_E6KOMjbPhqx1kCN0txNfZZCzzQIA3pF",
+      "pdfUrl": "https://drive.google.com/file/d/1_E6KOMjbPhqx1kCN0txNfZZCzzQIA3pF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-6--Flashcards-18-cards-sEHPusUFxXG0avvTA",
+      "revisionUrl": "https://drive.google.com/file/d/1WxNHuZxQubEDI7ajbOyV9xoBc4pGB5NC/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "القيء وأسبابه الستة (EA/TEF، GERD، البواب، انسداد الاثنا عشر، malrotation وvolvulus، meconium ileus)، الدم في البراز وMeckel والتداخل، والإمساك الوظيفي وHirschsprung.",
+      "title": "Gastrointestinal Symptoms",
+      "updated": "2026-12-20",
+      "version": "v1",
+      "videoFileId": "",
+      "videoUrl": ""
+    },
+    {
+      "audioLinks": [
+        {
+          "label": "مراجعة صوتية للملخص",
+          "url": "./peds4-summary-review.mp3"
+        },
+        {
+          "label": "مراجعة صوتية للأسئلة",
+          "url": "./peds4-questions-review.mp3"
+        }
+      ],
+      "eyebrow": "Lecture 4",
+      "flashcardsCount": "18",
+      "flashcardsUrl": "",
+      "group": "",
+      "key": "peds-4lec",
+      "moreVideos": [],
+      "museReviewUrl": "",
+      "note": "v6: image audit fixes. The CF chest film on p9 was a text slide; it is now slide 55's hyperinflation/bronchiectasis CXR. CFTR and lobar captions corrected. 12 pages, 12 images (10 handout + 2 external licensed), 4 trees.",
+      "pdfFileId": "19xu_Im48uYCAf4370HEoi02YcKzZc-xE",
+      "pdfUrl": "https://drive.google.com/file/d/19xu_Im48uYCAf4370HEoi02YcKzZc-xE/view",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-4--Flashcards-18-cards-kwEysBv8RqPYECiNX",
+      "revisionLinks": [
+        {
+          "label": "اللي الدكتور ركز عليه · صفحة واحدة",
+          "url": "https://drive.google.com/file/d/1jd6ZXI1W_0__-jsFLeyWfyU56XSmxP1D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionUrl": "https://drive.google.com/file/d/1e0Y0h7HsWbrxt1dttBEctCg12XV6KJXK/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "subjectEn": "Pediatrics",
+      "summary": "الالتهاب الشعيبي (RSV)، الالتهاب الرئوي الفيروسي والبكتيري واللانمطي، التليف الكيسي، وموت الرضيع المفاجئ.",
+      "title": "Diseases of the Lower Respiratory Tract",
+      "updated": "2026-12-21",
+      "version": "v7",
+      "videoFileId": "",
+      "videoLength": "9:19",
+      "videoReviewUrl": "",
+      "videoUrl": "https://drive.google.com/file/d/1jA5-N2Z0ktGS0mVRLN4EJfNBc1CdqAKQ/view"
     }
-   ],
-   "revisionUrl": "https://drive.google.com/file/d/1e0Y0h7HsWbrxt1dttBEctCg12XV6KJXK/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
-   "subject": "peds",
-   "subjectAr": "أطفال",
-   "subjectEn": "Pediatrics",
-   "summary": "الالتهاب الشعيبي (RSV)، الالتهاب الرئوي الفيروسي والبكتيري واللانمطي، التليف الكيسي، وموت الرضيع المفاجئ.",
-   "title": "Diseases of the Lower Respiratory Tract",
-   "updated": "2026-12-21",
-   "version": "v7",
-   "videoFileId": "",
-   "videoLength": "9:19",
-   "videoReviewUrl": "",
-   "videoUrl": "https://drive.google.com/file/d/1jA5-N2Z0ktGS0mVRLN4EJfNBc1CdqAKQ/view"
-  }
- ],
- "recordings": [
-  {
-   "key": "rec-2026-12-29-sessions",
-   "order": 3,
-   "type": "daily",
-   "date": "2026-12-29",
-   "eyebrow": "تسجيل يومي",
-   "title": "Three sessions · Skills lab, video round and GD",
-   "summary": "Skills lab: blood pressure, cervical assessment, and second stage. Video round: obstetric complications. GD: late-pregnancy bleeding.",
-   "audioLabel": "التسجيل الصوتي",
-   "audioUrl": "./sessions-2026-12-30-obgyn.mp3",
-   "pdfUrl": "./obgyn-three-sessions-companion-2026-12-29.pdf"
-  },
-  {
-   "key": "rec-2026-12-29-obgyn03",
-   "order": 2,
-   "type": "daily",
-   "date": "2026-12-29",
-   "eyebrow": "تسجيل يومي",
-   "title": "OB/GYN Lecture 03 · Preconception care and prenatal lab testing",
-   "summary": "Preconception care and prenatal laboratory testing.",
-   "audioLabel": "التسجيل الصوتي",
-   "audioUrl": "./gyn3-bedtime.mp3"
-  },
-  {
-   "key": "rec-2026-12-29-obgyn02",
-   "order": 1,
-   "type": "daily",
-   "date": "2026-12-29",
-   "eyebrow": "تسجيل يومي",
-   "title": "OB/GYN Lecture 02 · Physiological changes and placental hormones",
-   "summary": "Physiological changes in pregnancy and placental hormones.",
-   "audioLabel": "التسجيل الصوتي",
-   "audioUrl": "./gyn2-bedtime.mp3"
-  }
- ],
- "bankSummaries": []
+  ],
+  "recordings": [
+    {
+      "key": "rec-2026-12-29-sessions",
+      "order": 3,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "Three sessions · Skills lab, video round and GD",
+      "summary": "Skills lab: blood pressure, cervical assessment, and second stage. Video round: obstetric complications. GD: late-pregnancy bleeding.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./sessions-2026-12-30-obgyn.mp3",
+      "pdfUrl": "./obgyn-three-sessions-companion-2026-12-29.pdf"
+    },
+    {
+      "key": "rec-2026-12-29-obgyn03",
+      "order": 2,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "OB/GYN Lecture 03 · Preconception care and prenatal lab testing",
+      "summary": "Preconception care and prenatal laboratory testing.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./gyn3-bedtime.mp3"
+    },
+    {
+      "key": "rec-2026-12-29-obgyn02",
+      "order": 1,
+      "type": "daily",
+      "date": "2026-12-29",
+      "eyebrow": "تسجيل يومي",
+      "title": "OB/GYN Lecture 02 · Physiological changes and placental hormones",
+      "summary": "Physiological changes in pregnancy and placental hormones.",
+      "audioLabel": "التسجيل الصوتي",
+      "audioUrl": "./gyn2-bedtime.mp3"
+    }
+  ],
+  "bankSummaries": [
+    {
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "lectureNumber": 1,
+      "cardKey": "gyn-1",
+      "cardKeys": [
+        "gyn-1b"
+      ],
+      "title": "Embryology & Genetics",
+      "version": "v1",
+      "updated": "2026-12-31",
+      "url": "./DocTorial-OBGYN-Lec1-Embryology-and-Genetics-bank-summary-ff45981c.pdf"
+    },
+    {
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "lectureNumber": 2,
+      "cardKey": "gyn-2",
+      "title": "Physiological Changes in Pregnancy & Placental Hormones",
+      "version": "v1",
+      "updated": "2026-12-31",
+      "url": "./DocTorial-OBGYN-Lec2-Physiological-Changes-and-Placental-Hormones-bank-summary-0dfa2019.pdf"
+    },
+    {
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "lectureNumber": 4,
+      "cardKey": "gyn-4",
+      "title": "Failed Pregnancy & GTN",
+      "version": "v1",
+      "updated": "2026-12-31",
+      "url": "./DocTorial-OBGYN-Lec4-Failed-Pregnancy-and-GTN-bank-summary-f1ea4f8d.pdf"
+    },
+    {
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "lectureNumber": 5,
+      "cardKey": "gyn-5",
+      "title": "Late Pregnancy Bleeding",
+      "version": "v3",
+      "updated": "2026-12-31",
+      "url": "./OBGYN-Lec5-Late-Pregnancy-Bleeding-QBank-Summary-v3-a96feabe.pdf"
+    }
+  ]
 }
