@@ -2,6 +2,16 @@
   "source_seq": 233,
   "cards": [
     {
+      "key": "gyn-video-review",
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "subjectEn": "OB/GYN",
+      "eyebrow": "مراجعة شاملة",
+      "title": "أهم اللي في أول ٥ محاضرات نسا",
+      "summary": "مراجعة فيديو عمودية لأهم نقاط أول خمس محاضرات نساء.",
+      "videoUrl": "https://drive.google.com/file/d/13Vxaz5ze19JFr-sLio7hsPE5zrdCV1Zi/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+    },
+    {
       "eyebrow": "Practical",
       "group": "العملي، 13 ديسمبر",
       "key": "im-clin-practical",
@@ -216,7 +226,6 @@
       "pdfFileId": "14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o",
       "pdfUrl": "https://drive.google.com/file/d/14EZy8dGSdygHlcMRtuA3n10BFrgSZq8o/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/OB-Lec-3--Preconception-and-prenatal-care-20-cards-2giN96iD7djVG3Iny",
-      "revisionUrl": "https://drive.google.com/file/d/1OFxFDmdCypUFEK6CF84sdOWN5r5ZcYlu/view",
       "subject": "gyn",
       "subjectAr": "نسا",
       "subjectEn": "OB/GYN",
@@ -454,7 +463,6 @@
       "pdfFileId": "11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S",
       "pdfUrl": "https://drive.google.com/file/d/11R-zBdXEQKbAFBZCZLlTbtuRf72a9M-S/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/ak5p15LE1BOvIg8le",
-      "revisionUrl": "https://drive.google.com/file/d/1bgZZkrdM0ZGDQZ3KOmSVx-0wpStnaAjr/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "subject": "peds",
       "subjectAr": "أطفال",
       "subjectEn": "Pediatrics",
@@ -493,7 +501,6 @@
       "pdfFileId": "1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ",
       "pdfUrl": "https://drive.google.com/file/d/1qIUB7Oo6Pb9TZCGgOlFB7oNf6hJyoYCJ/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Peds-Lec-3--Newborn-abdomen-jaundice-and-neonatal-infection-4DjRcHQ6U8ILtHfLb",
-      "revisionUrl": "https://drive.google.com/file/d/1wQXd2v-dF8OznD2zZbC4Rcgw9XXCT1aI/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "subject": "peds",
       "subjectAr": "أطفال",
       "subjectEn": "Pediatrics",
@@ -586,7 +593,6 @@
       "pdfFileId": "18wUEKNiGDTosBpl1giaQZNUnMw55PUzO",
       "pdfUrl": "https://drive.google.com/file/d/18wUEKNiGDTosBpl1giaQZNUnMw55PUzO/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-3--Breastfeeding-and-infant-nutrition-dxGud8NqjCtLEbJm0",
-      "revisionUrl": "https://drive.google.com/file/d/1ka-ed_9e59H9oJTnVb8uXyHfWs8LcmRd/view",
       "subject": "fm",
       "subjectAr": "أسرة",
       "subjectEn": "Family Medicine",
@@ -597,6 +603,36 @@
       "videoFileId": "1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq",
       "videoReviewUrl": "https://drive.google.com/file/d/1thgnnc3wKeFYIbid7mX77QdUGeQBtvkB/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "videoUrl": "https://drive.google.com/file/d/1R963xkhz-Igqcy80wKGz9XNJiMEtwwhq/view"
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 5",
+      "group": "",
+      "key": "fm-5",
+      "moreVideos": [],
+      "revisionUrl": "",
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "subjectEn": "Family Medicine",
+      "summary": "أرقام النمو، الـmilestones والـreflexes، قصر القامة، واضطرابات النمو والتطور.",
+      "title": "Child Growth & Development",
+      "updated": "2027-01-01",
+      "version": ""
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 4",
+      "group": "",
+      "key": "fm-4",
+      "moreVideos": [],
+      "revisionUrl": "",
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "subjectEn": "Family Medicine",
+      "summary": "اللقاحات الحية والمعطلة، المواعيد، الموانع، قرارات التيتانوس، واستدراك التطعيمات.",
+      "title": "Vaccination",
+      "updated": "2027-01-01",
+      "version": ""
     },
     {
       "audioLinks": [
@@ -617,7 +653,6 @@
       "pdfFileId": "1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT",
       "pdfUrl": "https://drive.google.com/file/d/1-qV4hW3fLBy2oyhkdDN6uSQcHEWyC8pT/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-2--Newborn-care-and-examination-obaV52Y7vBHTQqA0q",
-      "revisionUrl": "https://drive.google.com/file/d/1d1JUl8LKNmN_Iq68V2AQZaPAiaRph9Yf/view",
       "subject": "fm",
       "subjectAr": "أسرة",
       "subjectEn": "Family Medicine",
@@ -648,7 +683,6 @@
       "pdfFileId": "1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc",
       "pdfUrl": "https://drive.google.com/file/d/1fD2UrT-5A-dBZY8DPAqIBT8_MWSnoBOc/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Family-Medicine-Lec-1--Principles-of-family-medicine-KCgD6NroBoPMWCAyq",
-      "revisionUrl": "https://drive.google.com/file/d/11s8sAIJ8LQxg5NYT56qA4MJrd5F-T3mc/view",
       "subject": "fm",
       "subjectAr": "أسرة",
       "subjectEn": "Family Medicine",
@@ -757,7 +791,7 @@
       "pdfFileId": "1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM",
       "pdfUrl": "https://drive.google.com/file/d/1R21gtJrY7Npl_UcRdyVO2sAYD8AtU4vM/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/PsychiatryLec2PsychiatricInterview20cards-YHmCZb7venuk5Bt9L",
-      "revisionUrl": "https://drive.google.com/file/d/1uh_ePGSu2fCVzMd1L8FFGMhH2roNF496/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "revisionUrl": "",
       "subject": "psy",
       "subjectAr": "نفسية",
       "subjectEn": "Psychiatry",
@@ -873,7 +907,7 @@
           "url": "https://drive.google.com/file/d/1XrrxO23MfCYJ1zOh97K5bx-MqJyYFcyP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
         }
       ],
-      "revisionUrl": "https://drive.google.com/file/d/1Rk_GCJ6CE8QRlGUceYDifKWBb1rpDCSb/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "revisionUrl": "",
       "subject": "anes",
       "subjectAr": "تخدير",
       "subjectEn": "Anesthesia",
@@ -885,6 +919,21 @@
       "videoReviewUrl": "https://drive.google.com/file/d/1hs0t3Kj_nZXS72gtC0FZFZY3vrW0yVZ_/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "videoUrl": "",
       "key": "anes-1"
+    },
+    {
+      "audioLinks": [],
+      "eyebrow": "Lecture 2",
+      "group": "",
+      "key": "anes-2",
+      "moreVideos": [],
+      "revisionUrl": "",
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "subjectEn": "Anesthesia",
+      "summary": "انسداد مجرى الهواء وفتحه، الأدوات، توقع صعوبة التنبيب، تأكيد وضع الأنبوبة، والمضاعفات.",
+      "title": "Airway Management",
+      "updated": "2027-01-01",
+      "version": ""
     },
     {
       "audioLinks": [
@@ -1225,7 +1274,6 @@
       "pdfFileId": "1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY",
       "pdfUrl": "https://drive.google.com/file/d/1n2jryddku1s_KIHAg5F0ysFuOeJ2QsFY/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-5--Flashcards-18-cards-mki7p3OUYN6NX9Oc2",
-      "revisionUrl": "https://drive.google.com/file/d/1VnQvrmOSHzuo87rwIRWbPl3hy6Is37or/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "subject": "peds",
       "subjectAr": "أطفال",
       "subjectEn": "Pediatrics",
@@ -1285,12 +1333,7 @@
       "pdfFileId": "19xu_Im48uYCAf4370HEoi02YcKzZc-xE",
       "pdfUrl": "https://drive.google.com/file/d/19xu_Im48uYCAf4370HEoi02YcKzZc-xE/view",
       "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Pediatrics-Lec-4--Flashcards-18-cards-kwEysBv8RqPYECiNX",
-      "revisionLinks": [
-        {
-          "label": "اللي الدكتور ركز عليه · صفحة واحدة",
-          "url": "https://drive.google.com/file/d/1jd6ZXI1W_0__-jsFLeyWfyU56XSmxP1D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-        }
-      ],
+      "revisionLinks": [],
       "revisionUrl": "https://drive.google.com/file/d/1e0Y0h7HsWbrxt1dttBEctCg12XV6KJXK/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "subject": "peds",
       "subjectAr": "أطفال",
@@ -1384,6 +1427,179 @@
       "version": "v3",
       "updated": "2026-12-31",
       "url": "./OBGYN-Lec5-Late-Pregnancy-Bleeding-QBank-Summary-v3-a96feabe.pdf"
+    },
+    {
+      "subject": "gyn",
+      "subjectAr": "نسا",
+      "lectureNumber": 3,
+      "cardKey": "gyn-3",
+      "cardKeys": [
+        "gyn-3c"
+      ],
+      "title": "Preconception & Prenatal Care",
+      "version": "v2",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-OBGYN-Lec3-Preconception-and-Prenatal-Care-bank-summary-394b8737.pdf"
+    },
+    {
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "lectureNumber": 1,
+      "cardKey": "peds-1",
+      "title": "Neonatology",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Pediatrics-Lec1-Neonatology-bank-summary-5baf1b53.pdf"
+    },
+    {
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "lectureNumber": 2,
+      "cardKey": "peds-2",
+      "title": "Neonatal GI, Jaundice & Sepsis",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Pediatrics-Lec2-Neonatal-GI-Jaundice-Sepsis-bank-summary-f50c1c61.pdf"
+    },
+    {
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "lectureNumber": 3,
+      "cardKey": "peds-3",
+      "title": "Upper Respiratory Tract Diseases",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Pediatrics-Lec3-Upper-Respiratory-Tract-bank-summary-778b4ba8.pdf"
+    },
+    {
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "lectureNumber": 4,
+      "cardKey": "peds-4lec",
+      "title": "Lower Respiratory Tract Diseases",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Pediatrics-Lec4-Lower-Respiratory-Tract-bank-summary-f96ca4c3.pdf"
+    },
+    {
+      "subject": "peds",
+      "subjectAr": "أطفال",
+      "lectureNumber": 5,
+      "cardKey": "peds-5",
+      "title": "GIT Diseases: Diarrhoea & Dehydration",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Pediatrics-Lec5-GIT-Diarrhea-Dehydration-bank-summary-d407735e.pdf"
+    },
+    {
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "lectureNumber": 1,
+      "cardKey": "fm-1",
+      "title": "Principles of Family Medicine",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-FamilyMedicine-Lec1-Principles-bank-summary-ee8e80e5.pdf"
+    },
+    {
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "lectureNumber": 2,
+      "cardKey": "fm-2",
+      "title": "Clinical Assessment of the Newborn",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-FamilyMedicine-Lec2-Newborn-Assessment-bank-summary-5ba99f8d.pdf"
+    },
+    {
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "lectureNumber": 3,
+      "cardKey": "fm-3",
+      "title": "Nutrition in Infants & Toddlers",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-FamilyMedicine-Lec3-Nutrition-bank-summary-486ca6f6.pdf"
+    },
+    {
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "lectureNumber": 4,
+      "cardKey": "fm-4",
+      "title": "Vaccination",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-FamilyMedicine-Lec4-Vaccination-bank-summary-639f7e22.pdf"
+    },
+    {
+      "subject": "fm",
+      "subjectAr": "أسرة",
+      "lectureNumber": 5,
+      "cardKey": "fm-5",
+      "title": "Child Growth & Development",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-FamilyMedicine-Lec5-Child-Growth-bank-summary-d7501d16.pdf"
+    },
+    {
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "lectureNumber": 2,
+      "cardKey": "psy-2",
+      "title": "Mental State Examination",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Psychiatry-Lec1-Mental-State-Examination-bank-summary-ee630601.pdf"
+    },
+    {
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "lectureNumber": 2,
+      "cardKey": "psy-2",
+      "title": "Psychiatric Interview",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Psychiatry-Lec2-Psychiatric-Interview-bank-summary-2cfb3af8.pdf"
+    },
+    {
+      "subject": "psy",
+      "subjectAr": "نفسية",
+      "lectureNumber": 3,
+      "cardKey": "psy-3",
+      "title": "Schizophrenia",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Psychiatry-Lec3-Schizophrenia-bank-summary-2548dc26.pdf"
+    },
+    {
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "lectureNumber": 1,
+      "cardKey": "anes-1",
+      "title": "Pre-operative Assessment & Preparation",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Anesthesia-Lec1-Preoperative-Assessment-bank-summary-9db0a2ff.pdf"
+    },
+    {
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "lectureNumber": 1,
+      "cardKey": "anes-1",
+      "title": "Consent for Anaesthesia & Surgery",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Anesthesia-Lec2-Consent-bank-summary-bd4cacdb.pdf"
+    },
+    {
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "lectureNumber": 2,
+      "cardKey": "anes-2",
+      "title": "Airway Management",
+      "version": "v1",
+      "updated": "2027-01-01",
+      "url": "./DocTorial-Anesthesia-Lec3-Airway-Management-bank-summary-f1d54d21.pdf"
     }
   ]
 }
