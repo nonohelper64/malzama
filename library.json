@@ -1600,6 +1600,76 @@
       "version": "v1",
       "updated": "2027-01-01",
       "url": "./DocTorial-Anesthesia-Lec3-Airway-Management-bank-summary-f1d54d21.pdf"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-1",
+      "lectureNumber": 1,
+      "title": "DM Classification & Diagnosis",
+      "url": "./DocTorial-InternalMedicine-Lec1-DM-Classification-and-Diagnosis-bank-summary-36b0e9e3.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-2",
+      "lectureNumber": 2,
+      "title": "DM Acute Complications",
+      "url": "./DocTorial-InternalMedicine-Lec2-DM-Acute-Complications-bank-summary-216ca5ad.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-3",
+      "lectureNumber": 3,
+      "title": "DM Chronic Complications",
+      "url": "./DocTorial-InternalMedicine-Lec3-DM-Chronic-Complications-bank-summary-be0e7ef0.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-4",
+      "lectureNumber": 4,
+      "title": "DM Treatment",
+      "url": "./DocTorial-InternalMedicine-Lec4-DM-Treatment-bank-summary-c6458557.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-5",
+      "lectureNumber": 5,
+      "title": "Pituitary Disorders",
+      "url": "./DocTorial-InternalMedicine-Lec5-Pituitary-Disorders-bank-summary-cf5955c5.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-6-hyperthyroidism",
+      "lectureNumber": 6,
+      "title": "Hyperthyroidism",
+      "url": "./DocTorial-InternalMedicine-Lec6-Hyperthyroidism-bank-summary-25d14630.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
+    },
+    {
+      "subject": "im",
+      "subjectAr": "باطنة",
+      "cardKey": "im-7-hypothyroidism",
+      "lectureNumber": 7,
+      "title": "Hypothyroidism",
+      "url": "./DocTorial-InternalMedicine-Lec7-Hypothyroidism-bank-summary-f7752d6e.pdf",
+      "version": "v1",
+      "updated": "2027-01-01"
     }
   ]
 }
