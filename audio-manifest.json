@@ -26,8 +26,8 @@
   },
   {
     "file": "dm1-summary-short.mp3",
-    "bytes": 2572845,
-    "sha256": "c1f3ce4a97de57e476bb4acdfcb1bb43561a0161573be899965d0cb1544757f1"
+    "bytes": 1532282,
+    "sha256": "1f15b9166dce6b3964047e4cbf3064bf034e246ff4610588d3e3bf46dd6241b7"
   },
   {
     "file": "dm2-acute-questions-short.mp3",
@@ -36,8 +36,8 @@
   },
   {
     "file": "dm2-acute-summary-short.mp3",
-    "bytes": 2444973,
-    "sha256": "e4f2060e0c32ef80b3c74ec1058c8c1d42a0aa0ed5f01f94569066f9e5265532"
+    "bytes": 1609604,
+    "sha256": "2290d4d4cba3d3905744d2fc172f8101050d51b2e77f0dfac23ac2ffa0e89b70"
   },
   {
     "file": "dm3-chronic-questions-short.mp3",
@@ -46,8 +46,8 @@
   },
   {
     "file": "dm3-chronic-summary-short.mp3",
-    "bytes": 2331693,
-    "sha256": "f267bbc98342cd58da8d1aa814f6a42f35387fefa89671587d472ff2dd11732d"
+    "bytes": 1750457,
+    "sha256": "515db70f6ae60d8d37237f093c3885fc47fb29983f1174f90f71a68d8bb08800"
   },
   {
     "file": "dm4-management-questions-short.mp3",
@@ -56,8 +56,8 @@
   },
   {
     "file": "dm4-management-summary-short.mp3",
-    "bytes": 2274093,
-    "sha256": "b31970e761bede05d375c64a6e61f8e9c1bfb1831e5968837bfab96f2b77cac4"
+    "bytes": 1583273,
+    "sha256": "ad342855d5fae8e4452a4de202b810acc71609fae47fd02fba82bb387a9ff49f"
   },
   {
     "file": "fm1-principles-questions-short.mp3",
@@ -211,8 +211,8 @@
   },
   {
     "file": "pituitary-summary-6210c7b7.mp3",
-    "bytes": 2784429,
-    "sha256": "dd35e01ac41bb42fd3890053376267ec41d8bc831f1c087fff182c56d505bdcf"
+    "bytes": 1543149,
+    "sha256": "447e35b23fa608ac882e7faf3c3d4d9457de2b177727a419ec4c16e469b6b154"
   },
   {
     "file": "psy1-signs-questions-short.mp3",
