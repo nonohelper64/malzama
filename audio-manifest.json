@@ -110,6 +110,11 @@
     "sha256": "afd6562aa293238b5aac79fa6b28d8644b456f87a3a60a263b29adbce002f3d8"
   },
   {
+    "file": "gyn1-summary.mp3",
+    "bytes": 1456631,
+    "sha256": "a6d1fe1134fee11a65800065b1b6eab424a69f83a8dd35cc5ce5c3633d5ee62f"
+  },
+  {
     "file": "gyn2-questions.mp3",
     "bytes": 2127405,
     "sha256": "cbf04665ccdd29681de50910deb0a62ded55877d5e7e2d330bb0bbcd5ba3baa7"
@@ -125,14 +130,19 @@
     "sha256": "7a8a7f2ef9a9694060edc8be0ffdc7d608ffe55f11a055b76a2fd99b0969c9f2"
   },
   {
+    "file": "gyn2-summary.mp3",
+    "bytes": 1755472,
+    "sha256": "dacf77db7157c5de82e362209d292d53ca6c752ddb788490614bc57aca195fdf"
+  },
+  {
     "file": "gyn3-questions-short.mp3",
     "bytes": 3361197,
     "sha256": "c08c877f6405f9051d484e9f1806b9ebf76d0687dad5e9a01375c10c544bbacb"
   },
   {
     "file": "gyn3-summary-short.mp3",
-    "bytes": 2577837,
-    "sha256": "d4963e78d8c32aa0f9054ee7b58a8567987c1693f92b3dec6c30a963394cc689"
+    "bytes": 1424866,
+    "sha256": "09563265facc926f8dcc71abfb389373e3b90208afc7969dbcd0df029d63f945"
   },
   {
     "file": "gyn3c-prenatal-questions-short.mp3",
@@ -141,8 +151,13 @@
   },
   {
     "file": "gyn3c-prenatal-summary-short.mp3",
-    "bytes": 2454573,
-    "sha256": "334cbf940239efc59b649b8b44e0883a4db4a2c23d1406ed242a646b9346c2b3"
+    "bytes": 1677314,
+    "sha256": "c33460cf3707b9ec12bdb12fe8a9c3b65c6eeb04a0f53d4a0d8c47d44f458e52"
+  },
+  {
+    "file": "gyn5-summary-review.mp3",
+    "bytes": 1708661,
+    "sha256": "363a2649e30b59f8566d7f0c16a5a0c5cd638f577641ef0ca5db03362c0c525f"
   },
   {
     "file": "lrt-questions-77fe6fb0.mp3",
