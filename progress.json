@@ -1,0 +1,29 @@
+{
+  "asOf": "2027-01-01",
+  "subjects": {
+    "im": {
+      "done": 1,
+      "total": 7
+    },
+    "gyn": {
+      "done": 2,
+      "total": 9
+    },
+    "peds": {
+      "done": 4,
+      "total": 6
+    },
+    "fm": {
+      "done": 0,
+      "total": 5
+    },
+    "psy": {
+      "done": 0,
+      "total": 4
+    },
+    "anes": {
+      "done": 0,
+      "total": 2
+    }
+  }
+}

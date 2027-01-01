@@ -1,0 +1,43 @@
+{
+  "byCardKey": {
+    "anes-1": {
+      "url": "mistakes-anesthesia-lecture-1.pdf",
+      "count": 3
+    },
+    "anes-2": {
+      "url": "mistakes-anesthesia-lecture-2.pdf",
+      "count": 1
+    },
+    "gyn-1": {
+      "url": "mistakes-obgyn-lecture-1.pdf",
+      "count": 8
+    },
+    "gyn-5": {
+      "url": "mistakes-obgyn-lecture-5.pdf",
+      "count": 1
+    },
+    "gyn-6": {
+      "url": "mistakes-obgyn-lecture-6.pdf",
+      "count": 2
+    },
+    "peds-1": {
+      "url": "mistakes-pediatrics-lecture-1.pdf",
+      "count": 2
+    },
+    "peds-3": {
+      "url": "mistakes-pediatrics-lecture-3.pdf",
+      "count": 2
+    },
+    "psy-2": {
+      "url": "mistakes-psychiatry-lecture-2.pdf",
+      "count": 1
+    }
+  },
+  "bySubject": {
+    "peds": {
+      "url": "mistakes-pediatrics-unassigned.pdf",
+      "count": 7
+    }
+  },
+  "asOf": "2027-01-01"
+}

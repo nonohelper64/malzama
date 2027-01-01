@@ -1,0 +1,75 @@
+{
+  "asOf": "2027-01-01",
+  "source": "review tab",
+  "counts": {
+    "overdue": 6,
+    "today": 1,
+    "upcoming": 1
+  },
+  "items": [
+    {
+      "subject": "gyn",
+      "subjectTitle": "OB/GYN",
+      "lecture": "Lecture 2 - Physiological Changes in Pregnancy and Placental Hormones",
+      "dueDate": "2026-12-28",
+      "status": "overdue",
+      "daysFromNow": -4
+    },
+    {
+      "subject": "peds",
+      "subjectTitle": "Pediatrics",
+      "lecture": "Lecture 1 - Birth Injuries, Newborn Examination, Fetal Growth",
+      "dueDate": "2026-12-28",
+      "status": "overdue",
+      "daysFromNow": -4
+    },
+    {
+      "subject": "peds",
+      "subjectTitle": "Pediatrics",
+      "lecture": "Lecture 3 - Upper Respiratory Tract Infections",
+      "dueDate": "2026-12-28",
+      "status": "overdue",
+      "daysFromNow": -4
+    },
+    {
+      "subject": "peds",
+      "subjectTitle": "Pediatrics",
+      "lecture": "Lecture 2 - Gastrointestinal, Hepatobiliary and Neonatal Infections",
+      "dueDate": "2026-12-29",
+      "status": "overdue",
+      "daysFromNow": -3
+    },
+    {
+      "subject": "peds",
+      "subjectTitle": "Pediatrics",
+      "lecture": "Lecture 4 - Diseases of the Lower Respiratory Tract",
+      "dueDate": "2026-12-29",
+      "status": "overdue",
+      "daysFromNow": -3
+    },
+    {
+      "subject": "im",
+      "subjectTitle": "Internal Medicine",
+      "lecture": "Lecture 1 - Diabetes Mellitus: Diagnosis and Classification",
+      "dueDate": "2026-12-30",
+      "status": "overdue",
+      "daysFromNow": -2
+    },
+    {
+      "subject": "gyn",
+      "subjectTitle": "OB/GYN",
+      "lecture": "Lecture 1 - Embryology and Genetics",
+      "dueDate": "2027-01-01",
+      "status": "today",
+      "daysFromNow": 0
+    },
+    {
+      "subject": "gyn",
+      "subjectTitle": "OB/GYN",
+      "lecture": "Lecture 5 - Late Pregnancy Bleeding",
+      "dueDate": "2027-01-04",
+      "status": "upcoming",
+      "daysFromNow": 3
+    }
+  ]
+}
