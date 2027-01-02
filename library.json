@@ -880,6 +880,38 @@
       "videoRequestLabel": "اطلب فيديو"
     },
     {
+      "audioLinks": [],
+      "eyebrow": "Lecture 1",
+      "group": "",
+      "moreVideos": [],
+      "museReviewUrl": "https://drive.google.com/file/d/1_R53Fec6dMP8LTIi96RQgkbfbYKc1XIo/view",
+      "pdfFileId": "1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D",
+      "pdfUrl": "https://drive.google.com/file/d/1JIotpa9Ibi56VkIzM6Ow-mzE37Rdg99D/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "remnoteUrl": "https://www.remnote.com/w/6b1aa17fa0645c745119237c/Anesthesia-Lec-1--Preoperative-assessment-and-consent-rjOXPR4HHNN4ebzaI",
+      "revisionLinks": [
+        {
+          "label": "Consent v2",
+          "url": "https://drive.google.com/file/d/1XrrxO23MfCYJ1zOh97K5bx-MqJyYFcyP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+        }
+      ],
+      "revisionUrl": "",
+      "subject": "anes",
+      "subjectAr": "تخدير",
+      "subjectEn": "Anesthesia",
+      "summary": "Consent for anaesthesia and surgery: capacity, valid consent, and emergency exceptions.",
+      "title": "Consent for Anaesthesia & Surgery",
+      "updated": "2026-12-16",
+      "version": "",
+      "videoFileId": "",
+      "videoReviewUrl": "https://drive.google.com/file/d/1hs0t3Kj_nZXS72gtC0FZFZY3vrW0yVZ_/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "videoUrl": "",
+      "key": "anes-1",
+      "pdfButtonLabel": "Shared PDF · Lecture 1 + Lectures 2-3",
+      "remnoteButtonLabel": "Shared RemNote · Lecture 1 + Lectures 2-3",
+      "videoReviewButtonLabel": "Shared video review · Lecture 1 + Lectures 2-3",
+      "museReviewButtonLabel": "Muse review · Lecture 1 + Lectures 2-3"
+    },
+    {
       "audioLinks": [
         {
           "label": "مراجعة صوتية للملخص",
@@ -890,7 +922,7 @@
           "url": "./anes1-preop-questions-short.mp3"
         }
       ],
-      "eyebrow": "Lecture 1",
+      "eyebrow": "Lecture 2-3",
       "group": "",
       "moreVideos": [],
       "museReviewUrl": "https://drive.google.com/file/d/1_R53Fec6dMP8LTIi96RQgkbfbYKc1XIo/view",
@@ -901,28 +933,28 @@
         {
           "label": "Pre-op v3",
           "url": "https://drive.google.com/file/d/1Dbb89GJox9y_IF9lsFxfkXGD_eDwi8lF/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
-        },
-        {
-          "label": "Consent v2",
-          "url": "https://drive.google.com/file/d/1XrrxO23MfCYJ1zOh97K5bx-MqJyYFcyP/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
         }
       ],
       "revisionUrl": "",
       "subject": "anes",
       "subjectAr": "تخدير",
       "subjectEn": "Anesthesia",
-      "summary": "التقييم قبل العملية، والموافقة على التخدير والجراحة: شروطها، الأهلية والظروف الخاصة.",
-      "title": "Pre-operative Assessment and Consent",
+      "summary": "Premedication, Preoperative Risk Assessment, and Perioperative fluid therapy.",
+      "title": "Preoperative care",
       "updated": "2026-12-16",
       "version": "",
       "videoFileId": "",
       "videoReviewUrl": "https://drive.google.com/file/d/1hs0t3Kj_nZXS72gtC0FZFZY3vrW0yVZ_/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
       "videoUrl": "",
-      "key": "anes-1"
+      "key": "anes-preop-23",
+      "pdfButtonLabel": "Shared PDF · Lecture 1 + Lectures 2-3",
+      "remnoteButtonLabel": "Shared RemNote · Lecture 1 + Lectures 2-3",
+      "videoReviewButtonLabel": "Shared video review · Lecture 1 + Lectures 2-3",
+      "museReviewButtonLabel": "Muse review · Lecture 1 + Lectures 2-3"
     },
     {
       "audioLinks": [],
-      "eyebrow": "Lecture 2",
+      "eyebrow": "Lecture 4",
       "group": "",
       "key": "anes-2",
       "moreVideos": [],
@@ -1574,12 +1606,13 @@
     {
       "subject": "anes",
       "subjectAr": "تخدير",
-      "lectureNumber": 1,
-      "cardKey": "anes-1",
+      "lectureNumber": 2,
+      "cardKey": "anes-preop-23",
       "title": "Pre-operative Assessment & Preparation",
       "version": "v1",
       "updated": "2027-01-01",
-      "url": "https://drive.google.com/file/d/1EA3QBEAj2bm11sI_vRhTAvqSzdA7V4dr/view?usp=drivesdk&authuser=doctorial4au%40gmail.com"
+      "url": "https://drive.google.com/file/d/1EA3QBEAj2bm11sI_vRhTAvqSzdA7V4dr/view?usp=drivesdk&authuser=doctorial4au%40gmail.com",
+      "lectureLabel": "Lecture 2-3"
     },
     {
       "subject": "anes",
@@ -1594,7 +1627,7 @@
     {
       "subject": "anes",
       "subjectAr": "تخدير",
-      "lectureNumber": 2,
+      "lectureNumber": 4,
       "cardKey": "anes-2",
       "title": "Airway Management",
       "version": "v1",
